@@ -1,12 +1,12 @@
 {
- "atualizado_em": "2026-12-06T17:43:23.832947+00:00",
+ "atualizado_em": "2026-12-07T22:37:03.103076+00:00",
  "fontes": {
-  "Notícias": "ok (448 sinais)",
+  "Notícias": "ok (456 sinais)",
   "CVM fatos relevantes": "ok (25 sinais)",
   "CVM terceirizados": "erro: sem dados de terceirizados; arquivos: empregado_local_declaracao_genero['Local', 'Quantidade_Feminino', 'Quantidade_Masculino', 'Quantidade_Nao_Binario', 'Quantidade_Outros']; empregado_local_declaracao_raca['Local', 'Quantidade_Amarelo', 'Quantidade_Branco', 'Quantidade_Preto', 'Quantidade_Pardo']; empregado_local_faixa_etaria['Local', 'Quantidade_Ate30Anos', 'Quantidade_30a50Anos', 'Quantidade_Acima50Anos']; empregado_PCD['Codigo_Posicao', 'Posicao', 'Quantidade_PCD', 'Quantidade_Nao_PCD', 'Quantidade_Sem_Resposta']; empregado_posicao_declaracao_genero['Posicao', 'Quantidade_Feminino', 'Quantidade_Masculino', 'Quantidade_Nao_Binario', 'Quantidade_Outros']; empregado_posicao_declaracao_raca['Posicao', 'Quantidade_Amarelo', 'Quantidade_Branco', 'Quantidade_Preto', 'Quantidade_Pardo']; empregado_posicao_faixa_etaria['Posicao', 'Quantidade_Ate30Anos', 'Quantidade_30a50Anos', 'Quantidade_Acima50Anos']; empregado_posicao_local['Posicao', 'Quantidade_Norte', 'Quantidade_Nordeste', 'Quantidade_Centro_Oeste', 'Quantidade_Sudeste']",
-  "BNDES": "erro: <urlopen error [Errno 111] Connection refused>",
+  "BNDES": "erro: nenhuma data legível; colunas=['cliente_cpf_cnpj_uf_municipio_municipio_codigo_data_da_contratacao_valor_da_operacao_em_reais_valor_desembolsado_reais_fonte_de_recurso_desembolsos_custo_financeiro_juros_prazo_carencia_meses_prazo_amortizacao_meses_modalidade_de_apoio_forma_de_apoio_produto_instrumento_financeiro_inovacao_area_operacional_setor_cnae_subsetor_cnae_agrupado_subsetor_cnae_codigo_subsetor_cnae_nome_setor_bndes_subsetor_bndes_porte_do_cliente_natureza_do_cliente_instituicao_financeira_credenciada_cnpj_do_agente_financeiro_situacao_da_operacao']",
   "Querido Diário": "erro: nenhuma consulta respondeu",
-  "Alertas Google": "ok (49 sinais) — 8 alertas, 68 itens lidos",
+  "Alertas Google": "ok (84 sinais) — 8 alertas, 101 itens lidos",
   "Vagas por cargo": "erro: a Gupy não devolveu vagas HTTP Error 404: Not Found"
  },
  "empresas": [
@@ -70,9 +70,76 @@
     },
     {
      "fonte": "Notícias",
-     "texto": "WEG prevê concluir em 2027 expansão de R$ 128 milhões na fábrica de Gravataí - Giro de Gravataí",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLW5XamdBSWxDYS1nbklMQWRhRGdwVzF3amxRazlKd3VSUC1CVjNtWXdyeGpIc25rTjZlV29FdGFWb01fdExRYVBtOExuTG1yQURpSXljeDhEb2xJbk1NUHl3bDRnam51bG5JSGRwNVp5LWo1WUNSZ2loMG9kREVfcWxzalJBZG5lTjRNdlFGeTBzYVJwVUJxb2hvMnhERE5IaGVSUC01bFI2UQ?oc=5",
-     "data": "2026-12-03",
+     "texto": "WEG tem 38 vagas de emprego abertas em SC, 27 em Itajaí; confira - Visor Notícias",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTXF6VWt2Y1lySEM4ZHZtRUZBajRnb19rREU2REZGTlFXVzVnOWg3UUJpdzU5bm5BM1NXTmpERDV3OXM4UG12ZWFTVmRWcWx4NnlkQnRiQU5CSVNOSHhUWFEwUWxqMTczeHo1dDRoOVNoVlRRRGMxQzliTkdnMklCUEEwd3RHLTMwcnpFa2dfMXgtVjZEZ2FYcTVPMU5ObVI3Nk5UdU130gGmAUFVX3lxTE1NcXpVa3ZjWXJIQzhkdm1FRkFqNGdvX2tERTZERkZOUVdXNWc5aDdRQml3NTlubkEzU1dOakRENXc5czhQbXZlYVNWZFZxbHg2eWRCdGJBTkJJU05IeFRYUTBRbGoxNzN4ejV0NGg5U2hWVFFEYzFDOWJOR2cySUJQQTB3dEctMzByekVrZ18xeC1WNkRnYVhxNU8xTk5tUjc2TlR1TXc?oc=5",
+     "data": "2026-12-07",
+     "pontos": 3
+    }
+   ]
+  },
+  {
+   "empresa": "JBS",
+   "segmento": "Alimentos (carnes)",
+   "cidade": "São Paulo",
+   "estado": "SP",
+   "funcionarios": "90255",
+   "busca": "JBS",
+   "score": 35,
+   "sinais": [
+    {
+     "fonte": "CVM",
+     "texto": "Assembleia: Aprovação de contratação de financiamento do BNDES",
+     "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594024&numSequencia=1118730&numVersao=1",
+     "data": "2026-11-26",
+     "pontos": 8
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "JBS/Seara está com vagas abertas para contratação imediata em Itaiópolis; confira os cargos - Riomafra Mix",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVVNQZmt4OG8xWWd0Mzk3RXphU1U5T1Y5UzloU0NFNjBPQm03UzVpTUtLbzVSNlpUTzNlRG1paUMxdzRQUG5JS2x5bE1Ud0ZuTXZ0RWhQRWFaWS1pOWowdFZMZUlucWZDeGdDOU1xc3R3eUtiWklhUWpkQVBzOWZqZTZBai1uUmFDUHBmeTNuaVdmX1QyYU1mSmNYUVJXMG1HZlpJMEg1WTRZRGg3aVN3d3V0bWQwbGFmcXVOQUN4MXVkMUxLUUpoR2o0Qm9EZTBJ?oc=5",
+     "data": "2026-12-01",
+     "pontos": 6
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "JBS anuncia centenas de vagas de emprego em fábricas da Seara em Santa Catarina, com contratação imediata, oportunidades sem experiência e benefícios como plano de saúde e participação nos resultados - CPG Click Petróleo e Gás",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQ3lxYjI0Tmp4ZFhsNlEyZWhxMFVwSGY3eGZqZVAyNEIyb2ZmaFZfQjJCN1A3dnpVY1RJVjJrVWVoOEFTNjRkem8wcngwemhGRzdPbkQ2SjRmekc3dFhNNHBvT2pyMGc1OXAwNFF5UzNhTDBVQkxGU3F6MG9uV1VfNVh0ZWdDOWJoemlDelV0cDU4M0Q5RjRLUml4X1RzRkdrSmRpQmt6LVZnZTRTcUV1NWpIUDRvTmZYbFkwQV94NXlvcTBsalBtMlMxYkJybUx3N094NVFDV0VjdndlcmxqNlZMY2x6LWdJMnlpOEVZbzRXYURhM0xVU3R3?oc=5",
+     "data": "2026-11-13",
+     "pontos": 6
+    },
+    {
+     "fonte": "Alerta Google",
+     "texto": "Alavancagem sobe em 14 de 24 empresas do agro, e juros altos pesam na expansão das lavouras",
+     "link": "https://www.portaldoagronegocio.com.br/economia/mercado-financeiro/noticias/alavancagem-sobe-em-14-de-24-empresas-do-agro-e-juros-altos-pesam-na-expansao-das-lavouras",
+     "data": "2026-12-07",
+     "pontos": 3
+    },
+    {
+     "fonte": "Alerta Google",
+     "texto": "Niterói, Rio e São Gonçalo têm vagas de emprego em seis empresas; veja cargos",
+     "link": "https://cidadedeniteroi.com/empregos/niteroi-rio-e-sao-goncalo-tem-vagas-de-emprego-em-seis-empresas-veja-cargos/",
+     "data": "2026-12-07",
+     "pontos": 3
+    },
+    {
+     "fonte": "Alerta Google",
+     "texto": "Confira as vagas de emprego da Agência do Trabalhador para esta segunda-feira",
+     "link": "https://tasabendo.com.br/emprego/confira-as-vagas-de-emprego-da-agencia-do-trabalhador-para-esta-segunda-feira06-12-2026/",
+     "data": "2026-12-06",
+     "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "JBS abre mais de 200 vagas de emprego em Goiás; veja cidades e como se candidatar - Daqui",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ25PZEszbFozY1pEX0NBRmdEbFdWbFE3T0FLdVZJTEJCVzlFdDVfYUVXcDg4a1RLc1VuZUgxR2dKLWdKcjhUOXVZOV8zMEZtdS16ZnFabDNxdk4zZjNFZThHUjdOZl9yajFHMU9HcDlmaTlhMzFtalZoaFA5OWdEaGJuYmJkbHd2NTBlTURqTzFreGl0UmI0aVhXMHR0X2hxc2tTX2U3dkdyOTkzazUxSGxWYzVVU3hnVjhSaVo3aUF0dmplcjJF?oc=5",
+     "data": "2026-12-04",
+     "pontos": 3
+    },
+    {
+     "fonte": "CVM",
+     "texto": "Reunião da Administração: Aprovação de contratação de fiança bancária",
+     "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594023&numSequencia=1118729&numVersao=1",
+     "data": "2026-11-26",
      "pontos": 3
     }
    ]
@@ -84,21 +151,21 @@
    "estado": "SP",
    "funcionarios": "23818",
    "busca": "Suzano",
-   "score": 36,
+   "score": 35,
    "sinais": [
-    {
-     "fonte": "Alerta Google",
-     "texto": "Big techs estão contratando no Brasil: veja vagas abertas - Estadão",
-     "link": "https://www.estadao.com.br/tecmundo/big-techs/oracle-microsoft-apple-e-mais-confira-vagas-de-emprego-disponiveis-em-big-techs-no-brasil/",
-     "data": "2026-12-05",
-     "pontos": 6
-    },
     {
      "fonte": "Notícias",
      "texto": "Atacadão inaugura segunda loja em Suzano (SP) e gera mais de 480 empregos nova unidade possui 3,6 mil m² de área de vendas - Sincovaga Notícias",
      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPM0xwQ0xod0JBa3NNd2VpUDRuakowdzRBdXhvQVZCRlIwRFowTkZKdmFkNFBsS3lOUGI2dWhuOTBKT3doRmNwVnk3NkxQTGRlUUZaVTlobGNkX3VtbGE1MEpqbjduT0NncmJtbU16WENlcWVUMXlldlllSnhoUWlTaGJ3RTZiSE4wLThwLVgyQ1RWSnA0RHY3VkFTUmFOS0tGRVQwZ0pRRDhDRjIyQjdwb1o5eDI1bE80d0NVYjBCRndaX2xnWDl2d1M4MFFkMXlWU3dTWWxEOXdTREpJSHdFUWxCRWtxLXk0RlZxdWhNRHdBU0NI?oc=5",
      "data": "2026-12-04",
      "pontos": 6
+    },
+    {
+     "fonte": "Alerta Google",
+     "texto": "Klabin (KLBN11) enfrenta pressão nos lucros, contrata financiamento milionário e vê ações ...",
+     "link": "https://opetroleo.com.br/klabin-klbn11-enfrenta-pressao-nos-lucros-contrata-financiamento-milionario-e-ve-acoes-recuarem/",
+     "data": "2026-12-07",
+     "pontos": 5
     },
     {
      "fonte": "Notícias",
@@ -123,157 +190,23 @@
     },
     {
      "fonte": "Notícias",
-     "texto": "Professor de Educação Básica I de Suzano (SP): 30 vagas e prova em 13/12 - Meu Preparatório",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR2ZITkEzQ0lLVVE1YXhSYlRvNzFaWkxPeEdsV2NIQmh3M0hhQm1qSlpJWXNUNWJwbHZLNGJPS2tGR3NRWDBKM0V6UFN3dzl4ekQtcDRjckVFalRSRHhGQU5KS2xyS0x4VFRrNjliUnNHMkVxa2N4bnVuU0tXWHR1VFE2VFNXMDVQZVNtVlQ1UXR1MjFJdlQ5OEFENkk1V3RKWklPdnNGVzRBZmRzcEwwQlBDRG5fVjhWck9Z?oc=5",
-     "data": "2026-12-06",
-     "pontos": 3
-    },
-    {
-     "fonte": "Alerta Google",
-     "texto": "Câmara de Curral de Dentro (MG): concurso tem 5 vagas e salários de até R$ 2,5 mil",
-     "link": "https://noticias.meupreparatorio.com.br/concursos/curral-de-dentro-mg-camara-concurso-2026-5-vagas-inscricoes-31-12-a-30-01-2027",
-     "data": "2026-12-06",
-     "pontos": 3
-    },
-    {
-     "fonte": "Alerta Google",
-     "texto": "Cinco municípios de MS têm vagas abertas para trabalho na área florestal - Enfoque MS",
-     "link": "https://www.enfoquems.com.br/cinco-municipios-de-ms-tem-vagas-abertas-para-trabalho-na-area-florestal/",
-     "data": "2026-12-06",
-     "pontos": 3
-    }
-   ]
-  },
-  {
-   "empresa": "JBS",
-   "segmento": "Alimentos (carnes)",
-   "cidade": "São Paulo",
-   "estado": "SP",
-   "funcionarios": "90255",
-   "busca": "JBS",
-   "score": 34,
-   "sinais": [
-    {
-     "fonte": "CVM",
-     "texto": "Assembleia: Aprovação de contratação de financiamento do BNDES",
-     "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594024&numSequencia=1118730&numVersao=1",
-     "data": "2026-11-26",
-     "pontos": 8
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "JBS/Seara está com vagas abertas para contratação imediata em Itaiópolis; confira os cargos - Riomafra Mix",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVVNQZmt4OG8xWWd0Mzk3RXphU1U5T1Y5UzloU0NFNjBPQm03UzVpTUtLbzVSNlpUTzNlRG1paUMxdzRQUG5JS2x5bE1Ud0ZuTXZ0RWhQRWFaWS1pOWowdFZMZUlucWZDeGdDOU1xc3R3eUtiWklhUWpkQVBzOWZqZTZBai1uUmFDUHBmeTNuaVdmX1QyYU1mSmNYUVJXMG1HZlpJMEg1WTRZRGg3aVN3d3V0bWQwbGFmcXVOQUN4MXVkMUxLUUpoR2o0Qm9EZTBJ?oc=5",
-     "data": "2026-12-01",
-     "pontos": 6
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "JBS anuncia centenas de vagas de emprego em fábricas da Seara em Santa Catarina, com contratação imediata, oportunidades sem experiência e benefícios como plano de saúde e participação nos resultados - CPG Click Petróleo e Gás",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQ3lxYjI0Tmp4ZFhsNlEyZWhxMFVwSGY3eGZqZVAyNEIyb2ZmaFZfQjJCN1A3dnpVY1RJVjJrVWVoOEFTNjRkem8wcngwemhGRzdPbkQ2SjRmekc3dFhNNHBvT2pyMGc1OXAwNFF5UzNhTDBVQkxGU3F6MG9uV1VfNVh0ZWdDOWJoemlDelV0cDU4M0Q5RjRLUml4X1RzRkdrSmRpQmt6LVZnZTRTcUV1NWpIUDRvTmZYbFkwQV94NXlvcTBsalBtMlMxYkJybUx3N094NVFDV0VjdndlcmxqNlZMY2x6LWdJMnlpOEVZbzRXYURhM0xVU3R3?oc=5",
-     "data": "2026-11-13",
-     "pontos": 6
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "JBS vê potencial de ampliar receita em US$ 10,3 bilhões com expansão no Sudeste Asiático - Times Brasil | CNBC",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUlVLdTdPZDRYX042T0p1aFdEMEJjbjRWcllXbEdZMkx5ZEY0bkV2NTBEUEg4VnpRQzNQQm9vZ0pPdDhqUHVzSGR3Z0Y0eVJvaWRULVQ3ZUFZSDFlcE1xQzRtRjdJMlJnTzhCNG5EVE1LTW5WcmdyUEhsTVdraURMQUVoYThsUWU5TzB0U0VMblJtN0Z2NVBqam1nSU9WZG95cUtLRC1aXzdDRlhuSHRCTTRvRTdidmR3bmdtWXBoc2ZSQmdGaHhmVUJ5b1pGRmM?oc=5",
-     "data": "2026-11-26",
-     "pontos": 3
-    },
-    {
-     "fonte": "CVM",
-     "texto": "Reunião da Administração: Aprovação de contratação de fiança bancária",
-     "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594023&numSequencia=1118729&numVersao=1",
-     "data": "2026-11-26",
+     "texto": "Suzano abre cinco vagas de emprego em Suzano e Mogi das Cruzes - Portal News",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUi1xY2JqRm1Kb3RKTUV4T0NIZl80RmtWcnUtWEJEMGhoaklSaC1ISk5FM3p1YllPVjNyQ3Z1Z3d0M1hYcURCb2dyY1NXdGZ5dGZRZjVSNy1mZDNQZkdBNUthc1VjbHprZ29PczhybmpsajFDX21KSnpxY213ZUVfSWJNTzBvRUZJSG5xcm4zWG5sYkszRzV6T0NZR1VMWWJPOHBoZlQzQjRfdmdHTk5FQ0xJZw?oc=5",
+     "data": "2026-12-07",
      "pontos": 3
     },
     {
      "fonte": "Notícias",
-     "texto": "Flora volta às origens e inicia novo ciclo de expansão sob o guarda-chuva da JBS - Money Report",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNEtUZ2FzaWRtS2NIYlBERGQwN3VvSG9UZnpETFpKRWFPTFp5TjBDTUlidEVpbnRsaXNfRVNPZGRJUDFiSXNSXzhTb0h0cUJwb3dHd3FDYlhXUDgtWF9rajdja00xbERyNEFqNVl6a2pNUGhHNG5NNFktclR5NUVUU0J4NEtISno0WUhVZm5iZ0ZyWFFkTU11S1B3WFBpaUtzajVneW53U3ZfTjBoRjFfRTN3S1NXR0dHd2NNaUFn?oc=5",
-     "data": "2026-11-14",
+     "texto": "Suzano abre 10 vagas em Água Clara, Bataguassu, Brasilândia, Ribas do Rio Pardo e Três Lagoas (MS) - Hojemais.com.br",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQLTA5NkZtMG0yNVJXYzBtSXNKekJ4TzdDRERrbkQtcnZaWDU4Wlo1STZUSDl2aWNWQkJyQzNicHppcC0xNUIzOFVmekltV2c3czVsY2VIRG91VE9fTlFlazQxTnFuNERFM2FPdFY2VmpaeFF6RndBWUZxRGZzRDl0LXNsX0MxR2taX29WV01FS3IxNXMwUzVMeVl0SFJKY0hEYjFvcTFXdDM5dTRNbmN4R2xWWnktTmxlWDVsaHY5YkxRdXBtZW1nSjRkYkVYcFZhRmFqUGh5WmpsR19XWkl5amF2OHprcmpqU1dZTUQyelFPaEF0WE5SeA?oc=5",
+     "data": "2026-12-07",
      "pontos": 3
     },
     {
      "fonte": "Notícias",
-     "texto": "Mais de 30 pessoas se candidataram a vagas para a JBS Friboi em parceria com a Prefeitura neste mês - Prefeitura de Barretos",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObURpcVc0aXlpX050X1lCX0l0NVdwRlB0NnRvTEk1RnlFNnRJMkx4anA1M19qTXhZM2ZaaFowWXFLN3hDWFRnX1VKaDdaclA4dGxGZVVETXc4NkcyT3dzc2hpMEY4c1BYX3FHdHZKNVBjbTR4Wmo0djBaUXVnYWV6RmxMR0wwUmNsTXZoM3dCa0VkdE5nM3ppZU9MZzUtd1haTjBDaWRaektDNmUtbWV5LVdtTmRrb3YzeG9tQkJKUFFBSkc1RHZsekFUUS1ib2FfX0F3ZGpyQkhyYTJ5?oc=5",
-     "data": "2026-11-11",
-     "pontos": 3
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "JBS conclui joint venture em Omã com investimento de US$ 150 milhões - CNN Brasil",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcTQtNFRLSFZ2eExXV0hFajJXVEtQUEhKbDZoSHN6dWhLTE9fdGhMbUZaQnJWM0tpV1dOMXhsUGU2Wmp5SjZPaDhYRlpsd1c3VkdSb2ZtWF9vbTVubDZuVVZoMHVWcW80VWNHemZpbWxwNmVCVXpKWWx1WGhxa2FIaVZTWkFodjM1SGlJdTRIT2VRN1ZrY1hfYXBoamVrd0xWTXlpSQ?oc=5",
-     "data": "2026-11-19",
-     "pontos": 2
-    }
-   ]
-  },
-  {
-   "empresa": "CSN - Companhia Siderúrgica Nacional",
-   "segmento": "Siderurgia e mineração",
-   "cidade": "São Paulo",
-   "estado": "SP",
-   "funcionarios": "21594",
-   "busca": "CSN",
-   "score": 34,
-   "sinais": [
-    {
-     "fonte": "Notícias",
-     "texto": "CSN oferece 250 vagas em mutirão de empregos em Volta Redonda - Jornal Folha do Aço",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMmg3TW9uMFZCQ1k2NDlpYmNhbHJqeTNVbHVIb2ZaQkNmbHlucGVJX1JBVkRGMjJrdWs1OWotcm1DN2VZMi03Yzg3bHlaUGR1Mkd6d0dManpqZWxKOWNuWEdMVWdBa192dWxtRFZwaEp1ZHRZajBVdmtSdDRCaFZOdnZJY1ZaR09rODBXMXhhSXJwZU5aMmJvMDloRTFHU3Bo?oc=5",
-     "data": "2026-11-10",
-     "pontos": 6
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "CSN oferece em Volta Redonda 250 vagas em mutirão de empregos - Foco Regional",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWUh0QmVtdVZiWEY3cnVCcHYwQm1EcVk2UDFPTkh3T2Z1WUJUQ3Fla2dRSHEzQ2I1RnVaVVUweUVpZ05oQjFjNGNIYWo4SnNGVExnZzQyYWRhaVUzMXB6VFNWZE9ObzBIamJMa2lXeVB2ZXdvNW0zRFc0aVlVMUVsS01PUlVrRWx3T2d2WTRB?oc=5",
-     "data": "2026-11-10",
-     "pontos": 6
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Em crise financeira, CSN enfrenta risco industrial; Inea condiciona licença ambiental à paralisação de três equipamentos estratégicos - Plox",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS0UzYXlSRlg3NkRkRkZZYUQ1RU9NN1E2endPMG9IcHRDbDhUOFd6YngxU1FrU0dWLUFsVUNsaW5XbktzN3RCOXJYSUw3RklPY0M5QS1VUlFIcHdrUjVsVmdCbUV3eVlYc3NWWEpJbmUyQV9KZ1gyNUw1R3VrLWNRSGFlSU1td1ZKNEJfMXk1U0FfNmVMWEhvUXAyNHhfUQ?oc=5",
-     "data": "2026-12-05",
-     "pontos": 5
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "CSN: Estado descarta fechamento da Usina Presidente Vargas, mas condiciona licença ambiental à paralisação de três equipamentos - Jornal Folha do Aço",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZU5McUxUZnU1NGNQTXlkQVNzRTZNSGdFVGU1M2QyM3M1WmRaSjNoeVRMZHZmbUtRZGNrMFg0a2VtZE5qWWwwVTNQLUdyZXo3Sm1sR1lBSTdDbEljQzk0QWpMQmJfTHY0ZTExcU1MZEhZZWdfbWNGQkJYQW5NcERmSEVfd2JFMHd1Q3FueDJkZGVUV2gzQzRNdTRBNlBHSEl6RWtNdHl4VTRnWVpISkJDdHNYLTR3OFNxNExSZWVhWWJudlVGSHpZalcweHk3czlrb2ZnVWhEOXRzb08wSFBLbUh6LXMteEpyMDFvUVRHanJqR3V0V3c?oc=5",
-     "data": "2026-12-05",
-     "pontos": 5
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Crise financeira e passivo ambiental ameaçam CSN; análise da licença ambiental pela CECA recomeça nesta terça-feira - Plox",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX3ZYRllzWGFUMTJ5LTBjVDNjZkVWcDFYdVU2ODVvWnBsQmtuRGJDSnVmRmxlZlFiM0xEbEl0SkFETjBtc1JEQnBiaGtNc1RVSmRqcHQ3RkdGZXloMkk1ODBoc1dIU1ZoZjZpMFJuV19SakZ0bjZ6SUo5OXVvTmNlT29xc1NsLXVyNmNvV2tqVU9ndmpJcUJYN3BWS2pYVURsdUZHNFc3MDNYTHpW?oc=5",
-     "data": "2026-12-05",
-     "pontos": 3
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "CSN terá de paralisar três unidades para obter licença ambiental em Volta Redonda - Agenda do Poder",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSm1vS2gtelhqaFNWWUhsNElsTDdZNUpLVEJHNFMzWjV2Nl9yVmg3bkNDMC1aWTZFR1J0TEJET0R0T0JqcnVwdzZQT3JnaF82S1pjN2pYN3I0b0IwZXVySjZJZF90NnhDVEQ5VEt0aktiZzYyUzM1YjgxOFZsRXJzMWF6VmtfdE5rWnRRV1k0QUN2S2U4THB6dG5PLTlPMjRLWmM5WkVTUTZNdi1GSWF0Nw?oc=5",
-     "data": "2026-12-05",
-     "pontos": 3
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Aclara contrata executivo ex-CSN e Vale como CEO no Brasil - CNN Brasil",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmxobW10UEJWNzA4MzBHVHczM29XNnREVU9XNTVKRTFsb1k5aUNMZHRBajhSMEhkYXB1eS1VZFROaFZEUWdINVhKTS1pVVNNc0NWYmRsenlIbmRNOG54OHJNdHFLMmZGQ3B1NFEwcUktTnAtUG0yM01yUnlLZ3FrUVVTT0x1aUJRdUhiVjVrdmlxd01lS2hoWGh3?oc=5",
-     "data": "2026-12-02",
-     "pontos": 3
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "CSN Mineração fecha contratos de R$ 734 milhões para expansão da Mina Casa de Pedra - Entre Rios News",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUlZjSjBKSG03ZDB4aDd6VURBSjJCdmFNSG5kOU14M2xHZWlWREt2WVRGR3RKd1RoeXpwcVFPU083TzZzcDh2bzBVN1pYaFlDYnJ3S1hQRXlMTWRLWDR5UkhVcVpOWkR3NThNOGRUcTFQOEdFR2JxVFhVRzZleURLc19lTnlRS1BSZGluZHlyX2EtOC1ZMHh0OGlCYV9QNGl2aXBMUUY2RkVCTU5kb1pGcm9HVEpmZDNxNHFuMXJUTDNkUk92Wm9Z?oc=5",
-     "data": "2026-11-30",
+     "texto": "Suzano abre 10 vagas na área florestal em Três Lagoas Ribas do Rio Pardo, Água Clara, Bataguassu e Brasilândia - msnews.com.br",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORXlkVko1Yll3OTg5ZXZiZlVGRy1jemdsQVV2alQtOGpXb1dfV3B2cjJkQW9pdEtMSDZqVGI0QUNVaWMtbnlKSkZRY25TTW04cC1jUnpJeVNfMmxOaW45NXdiMzY3N0NYaWpHVm5PeUxUdFg2Mm5oa2dBMklsSElHMGRwR2xwTFJsSmM1OEt2a0NCVi1fd0pjUXZpNVZ0eFU0YjNNcnV1YzdZUGQtS3RMV1dqbWdiZmptU09PQTBJV3hwQVlXZjk2RElHNU95YVdqeFotWG1wVzBaT192S3p5bk12Yw?oc=5",
+     "data": "2026-12-07",
      "pontos": 3
     }
    ]
@@ -316,10 +249,10 @@
      "pontos": 5
     },
     {
-     "fonte": "Alerta Google",
-     "texto": "CRB mira contratação de meia do Atlético para reforçar o elenco; saiba detalhes - TNH1",
-     "link": "https://www.tnh1.com.br/amp/nid/crb-mira-contratacao-de-meia-do-atletico-para-reforcar-o-elenco-saiba-detalhes/",
-     "data": "2026-12-05",
+     "fonte": "Notícias",
+     "texto": "Fábrica controlada pela Petrobras abre concurso com 126 vagas e salários de até R$ 8,2 mil na RMC; saiba mais - Banda B",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaXJmeHdETndyYnBjTVJOUGN1a2lLcFFOTUpaTUFXNERNOUhtRW9YT3lISmdlNVFXa3oxUzFrdDhOdEJvVUJMczB1WWlISzhFeU9sQmhFTXpzVDVWOS1nZW1TQ0w2MkpkRVNneFlSVXlUSmlhYzM3bUF3bDE4NnpMdE5lbmRXbFlPbWFMUVBrUjkyX1JWYmlJUGo2U0xRR0Nidmx5eUo4MkkzNWx2U0HSAbMBQVVfeXFMTllpZVdtQ1BqLWQwWHZLanFnOVRZZTBDVVJYVmNWdm5YdlRMMnVHV2h2cEFhZndUSzl2Tlg2TS03UG0zSUtKMlBmZ3NkOWVVbUZOZXJ6enpzcTFHMUh4YWlIc016X3VHb2NVbGNUVmQ1NHZDcUxhd0JvX1p1VlZ3bDEzQnExc203NERxanRTcm5NcXBZZFFHZEwwOEl4bEVacmlQT2pNeWVYTVYtMTAtYzhmck0?oc=5",
+     "data": "2026-12-03",
      "pontos": 3
     },
     {
@@ -338,9 +271,143 @@
     },
     {
      "fonte": "Notícias",
-     "texto": "Cerradinho prevê R$ 1,2 bi para expansão da Neomille após acordo com Petrobras - UOL Notícias",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcmpReUNzdWNuR1llM0tlYm8teVRnWGhDYkJjeld0czFHVm9yMkh0Mm5palpWNll5OFdySmROZGFfVzNLZ3dVV3BabVV0dGUyS0RteENPdmktLWVtZzY1clJ1blRRNWpOS1RFNVBnZmg1bkRTV3VSRFNkbEZRaEk3eFRoSi1UeV84b2JVYjNYMFNNaTFmX3NBTzBIUG16MUpiZE9VdUhDbk1vdVB0czVBVnV6UjZwdDhKbVRhRlM4LV9ES2RzbE1MUnZ6eGFINUgxUkFVR21hcVYwZEU0S3FNdGpTVS1mdw?oc=5",
-     "data": "2026-11-30",
+     "texto": "Seatrium tem 7 mil trabalhadores no estaleiro de Aracruz e pode abrir mais 3 mil vagas se ganhar plataformas da Petrobras - CPG Click Petróleo e Gás",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSldpTy1kTE1FTGo1RlYzZkJISVJRNkQyWlZiSE1EYWJHZk5ka2dmSTFzUE5Hb2JOTms1aV9SZXZlalVGSWc3OFhRRnlPdm52RFZJSEFjQ19vU0FVNWJiU29xdWNDYWwyc0J2NmVpOGxtOGNpNFEyM2RfVjRLZ3U0dlRUMFZyR1VTdmUyT3BxVmhtMUE4N25pdjRhSE1QU0VnZnFfWW1PS1p2bkFualRMNHJiQmF2ZS1qUGZJUkZONXZKUzBQSU9VcGNjSjNMMFRtV01tTnVSWHZQNUViS3E5MnFFdkw4d1hhRkxaSHNhYzdwN05FeHR3cmkySG8?oc=5",
+     "data": "2026-11-29",
+     "pontos": 3
+    }
+   ]
+  },
+  {
+   "empresa": "Klabin",
+   "segmento": "Papel e celulose",
+   "cidade": "São Paulo",
+   "estado": "SP",
+   "funcionarios": "16753",
+   "busca": "Klabin",
+   "score": 33,
+   "sinais": [
+    {
+     "fonte": "Notícias",
+     "texto": "Klabin (KLBN11) enfrenta pressão nos lucros, contrata financiamento milionário e vê ações recuarem - O Petróleo",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbzRoTGF5cUJaRWY2YmNRQ0EtS1FOS2loeVQyMzBIOTBXUnBncWVUSE5XaEN1TUUtSVlqNm41bDM0NUlDZ3JpNGJlYzA2dlUzak41NlJMVExRREYzdUtodGthQnNYeVlDa3UwOUVVWFNiMlZwVTRaMmktZlBodHZoSkxNOHhJNHNYYVNzQmNRMGJweE1jdE5nZUg1Q0l1a3ROczJCX1h0RDVwYkNYU3NOVl9HSFVWMlc2UWZDYVhB?oc=5",
+     "data": "2026-12-07",
+     "pontos": 5
+    },
+    {
+     "fonte": "Alerta Google",
+     "texto": "Klabin (KLBN11) enfrenta pressão nos lucros, contrata financiamento milionário e vê ações ...",
+     "link": "https://opetroleo.com.br/klabin-klbn11-enfrenta-pressao-nos-lucros-contrata-financiamento-milionario-e-ve-acoes-recuarem/",
+     "data": "2026-12-07",
+     "pontos": 5
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Klabin contrata financiamentos de até US$ 250 milhões com BBVA e EDC - ADVFN",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa3FmYXpPRzRuYmJ0YTk3ZTBnaW5OejM3d3R2TW8zalQ1TWxHczgwRzZaVWFBeEZBaEJHaVFJU3g4ZFZaXzA5anp0QjZIdUhkNEpMSFpZaERaeXYtZDBBOEJYSFp4UFRpM1ItbGcxNWhZblBTQXVvNWdYeUJScmhUM1ctTjNOODN4eEdueDBKMTZOYzM2NVdiWnhINHZQNWJyM3o3a0NB?oc=5",
+     "data": "2026-11-17",
+     "pontos": 5
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Klabin contrata financiamento de até US$ 100 milhões para projetos verdes - CNN Brasil",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUjl0NGh6T3luSXlmUk5qVFZ4MjFZeFVUc1dYeC0zTXdYYWoxLVoxR1dicTB4Mk5CcHp0UmgycVFvNlRldVhtRFM3bWZNUWpIaG42ZTR1VFZlMWp4d0Y0X2lUemlTYWk0MUZQUWRfNnNveHBXT1VGSGc4VHN3QTU4ZXhmTk9TSnVRNWFQS1ZaSkxTYkdXem1SaENuejZmRE84TUdvbUNpVWM0VVE?oc=5",
+     "data": "2026-11-16",
+     "pontos": 5
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Klabin contrata financiamento de US$ 150 milhões com agência canadense - CNN Brasil",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVzRrMU1IMmVWMENiU2Q4VTFpQTluV3ZOZGhYX191bjVVUVNxOU1teHpEQjYyR19kSzd1ajhNd0lPMFJBZC1uYjNYUEhTVEJPcEpTWjgxUjJObDlKUE1UVzNfTUtPdGo5YVkxZmcwbzkybW9FQ2ZGUkRhejFadFdVSGJnSG5pNG9mOXd2LURzZXpqM1BoN2VCeFVydUFSOGxOSFItS29GMA?oc=5",
+     "data": "2026-11-09",
+     "pontos": 5
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Klabin assina financiamento de até US$100 mi com BBVA Por Reuters - Investing.com Brasil - Finanças, Câmbio e Investimentos",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSXZWcmVicS1nTDFwV0lUMWR4VlBkMm0yTmZ6Zzd3d2FuQzBMVVRCYUFKaDUySnVCVUkyYXlDZDJMdnJ0ZTJ4Xy15d3BWZTNWX0luTlREWW8xRUE1dllqVXZ2NnhZdWk2VnFYaWhLOXpZUHBsUXI5M1lhNEtWVUVuSzZ6RVVkREJBQUZUazNSblJRX3A5SzUzUmdNNEFmMG90TzVoS1lWUXE4WUkw?oc=5",
+     "data": "2026-11-16",
+     "pontos": 4
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Gigante da celulose, Klabin recebe financiamentos de até US$ 250 milhões com bancos estrangeiros - ND Mais",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNak1DbmxpY0MyQ3ZJMS02LTlabElUNU5wMjIyTi1OWG1Ca0tURTdhSEFDMUVteTdYLTF3dnN1dWRWZ2Fhcm5QdWFtMjJiLVY5bzJCa3dSUUNjZVJxVUJPa3VTVGRGMEtlaTZPZXdpQ0JPeGJ2TnZPczFTRDF6SFNoWkZySmtuakFkLXdwbmhUS1YtS0l2ZmRyRA?oc=5",
+     "data": "2026-11-18",
+     "pontos": 2
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Klabin (KLBN11) assina financiamento de até US$ 100 mi com BBVA - Investidor10",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEhsckRvMVlEcVZQUDZTZUxYaEE2bFFBSTZKTkZaS0dleXpBc0pIUlZHODdNdVAzMU1CN2lpcGVnWmpWbmN0clppYXRuRXBpM2JabDQ2T1VDa09RdmtKSFBvVkY2dnJZZ0VPZk0zVUVPRzFSR1RLUVJHTVZSTndBYlFzUGMwRGx6SWliSXFTRkh4aWFRWHZaVjZkMTVuMFJSaUdTdm9zWG3SAa4BQVVfeXFMT204Y3lDVFVsZXVKZm1mYVRGYXdXVGdZNTZpazF3SjJGa2ZXUGVMNHlXZDBQVDRKcnBnblNoNjh0dW9SSk9RUTZhWmVBRGJPX0pVQW55Qkh1blFfbHozZDdBX1oxSHN6VUNpYnN5UmN3M1VJVzY0Sm9nbnY2ZGNwd2NZRDFpcGExZTUtS2hvSFotdXd5Qy1XTGlMNHlKdllzWGZxTFVoLTc4S01XOHdR?oc=5",
+     "data": "2026-11-17",
+     "pontos": 2
+    }
+   ]
+  },
+  {
+   "empresa": "CSN - Companhia Siderúrgica Nacional",
+   "segmento": "Siderurgia e mineração",
+   "cidade": "São Paulo",
+   "estado": "SP",
+   "funcionarios": "21594",
+   "busca": "CSN",
+   "score": 31,
+   "sinais": [
+    {
+     "fonte": "Notícias",
+     "texto": "CSN oferece 250 vagas em mutirão de empregos em Volta Redonda - Jornal Folha do Aço",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMmg3TW9uMFZCQ1k2NDlpYmNhbHJqeTNVbHVIb2ZaQkNmbHlucGVJX1JBVkRGMjJrdWs1OWotcm1DN2VZMi03Yzg3bHlaUGR1Mkd6d0dManpqZWxKOWNuWEdMVWdBa192dWxtRFZwaEp1ZHRZajBVdmtSdDRCaFZOdnZJY1ZaR09rODBXMXhhSXJwZU5aMmJvMDloRTFHU3Bo?oc=5",
+     "data": "2026-11-10",
+     "pontos": 6
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Em crise financeira, CSN enfrenta risco industrial; Inea condiciona licença ambiental à paralisação de três equipamentos estratégicos - Plox",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS0UzYXlSRlg3NkRkRkZZYUQ1RU9NN1E2endPMG9IcHRDbDhUOFd6YngxU1FrU0dWLUFsVUNsaW5XbktzN3RCOXJYSUw3RklPY0M5QS1VUlFIcHdrUjVsVmdCbUV3eVlYc3NWWEpJbmUyQV9KZ1gyNUw1R3VrLWNRSGFlSU1td1ZKNEJfMXk1U0FfNmVMWEhvUXAyNHhfUQ?oc=5",
+     "data": "2026-12-05",
+     "pontos": 5
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "CSN: Estado descarta fechamento da Usina Presidente Vargas, mas condiciona licença ambiental à paralisação de três equipamentos - Jornal Folha do Aço",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZU5McUxUZnU1NGNQTXlkQVNzRTZNSGdFVGU1M2QyM3M1WmRaSjNoeVRMZHZmbUtRZGNrMFg0a2VtZE5qWWwwVTNQLUdyZXo3Sm1sR1lBSTdDbEljQzk0QWpMQmJfTHY0ZTExcU1MZEhZZWdfbWNGQkJYQW5NcERmSEVfd2JFMHd1Q3FueDJkZGVUV2gzQzRNdTRBNlBHSEl6RWtNdHl4VTRnWVpISkJDdHNYLTR3OFNxNExSZWVhWWJudlVGSHpZalcweHk3czlrb2ZnVWhEOXRzb08wSFBLbUh6LXMteEpyMDFvUVRHanJqR3V0V3c?oc=5",
+     "data": "2026-12-05",
+     "pontos": 5
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "CSN abre processo seletivo para nove funções com vagas em Volta Redonda - Diário do Vale",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTEk2NmprWDRTMk1GbjhqSVhMcFhVV1FiRVR5ZUJ4WnhBcmZ2dDBUVzJ0UnpSU2YwUTB0RFlld2dlMUFHallJNHZ0X1daZjZlY0I5SFZPNlBPcjJZbUFyQmd2N3FFYS14eWM3R2JqU0R3UXNpQkVVQUxWU0dTWGQ2ZG9JWEctVXdpUGVwQWlONVhtUHAzcVRYZzZYblVmLUl3WjRNRmlFd1lJN0hmMkE?oc=5",
+     "data": "2026-12-07",
+     "pontos": 3
+    },
+    {
+     "fonte": "Alerta Google",
+     "texto": "CSN abre processo seletivo para nove funções com vagas em Volta Redonda",
+     "link": "https://diariodovale.com.br/economia/csn-abre-processo-seletivo-para-nove-funcoes-com-vagas-em-volta-redonda/",
+     "data": "2026-12-07",
+     "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Crise financeira e passivo ambiental ameaçam CSN; análise da licença ambiental pela CECA recomeça nesta terça-feira - Plox",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX3ZYRllzWGFUMTJ5LTBjVDNjZkVWcDFYdVU2ODVvWnBsQmtuRGJDSnVmRmxlZlFiM0xEbEl0SkFETjBtc1JEQnBiaGtNc1RVSmRqcHQ3RkdGZXloMkk1ODBoc1dIU1ZoZjZpMFJuV19SakZ0bjZ6SUo5OXVvTmNlT29xc1NsLXVyNmNvV2tqVU9ndmpJcUJYN3BWS2pYVURsdUZHNFc3MDNYTHpW?oc=5",
+     "data": "2026-12-05",
+     "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "CSN terá de paralisar três unidades para obter licença ambiental em Volta Redonda - Agenda do Poder",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSm1vS2gtelhqaFNWWUhsNElsTDdZNUpLVEJHNFMzWjV2Nl9yVmg3bkNDMC1aWTZFR1J0TEJET0R0T0JqcnVwdzZQT3JnaF82S1pjN2pYN3I0b0IwZXVySjZJZF90NnhDVEQ5VEt0aktiZzYyUzM1YjgxOFZsRXJzMWF6VmtfdE5rWnRRV1k0QUN2S2U4THB6dG5PLTlPMjRLWmM5WkVTUTZNdi1GSWF0Nw?oc=5",
+     "data": "2026-12-05",
+     "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Aclara contrata executivo ex-CSN e Vale como CEO no Brasil - CNN Brasil",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmxobW10UEJWNzA4MzBHVHczM29XNnREVU9XNTVKRTFsb1k5aUNMZHRBajhSMEhkYXB1eS1VZFROaFZEUWdINVhKTS1pVVNNc0NWYmRsenlIbmRNOG54OHJNdHFLMmZGQ3B1NFEwcUktTnAtUG0yM01yUnlLZ3FrUVVTT0x1aUJRdUhiVjVrdmlxd01lS2hoWGh3?oc=5",
+     "data": "2026-12-02",
      "pontos": 3
     }
    ]
@@ -352,7 +419,7 @@
    "estado": "RJ",
    "funcionarios": "72581",
    "busca": "Vale",
-   "score": 31,
+   "score": 30,
    "sinais": [
     {
      "fonte": "Notícias",
@@ -370,44 +437,44 @@
     },
     {
      "fonte": "Notícias",
-     "texto": "Vale prevê destinar mais de 70% dos investimentos de expansão a metais básicos - Times Brasil | CNBC",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNajVjbGZ4V2FpQ3o2VEQyal81V1ZDZTF3YjdmZXU0LTcyS0RrUEhXb2FKMTlibXBwSXhPSVAzbXdZOF8yNnpZMVl6SGVZaXVzWmpXek9FOHpCc0Q4UUQwUjRzclY5SzlhS0ZtX09PUWk2UXM5NDRwUTdPNFZfdlAtUV9JaTBzaHUzTThYUmpycUwyeDEzRFJPOFcwRDZpLWxSVVNyZkxxSmJNelVnX3dYWWVfckJsSVMtc3BLVmNiNTdiYWc?oc=5",
-     "data": "2026-12-02",
-     "pontos": 5
+     "texto": "Cativa anuncia reestruturação para 2027 em meio a demissões de trabalhadores no Vale do Itajaí - Testo Notícias",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMkEyNGhHUlJNcWhMckF6NEpjQXZTcjBhYmw2bjl4V21XbnFfQTY1aGxUNVhXcllLSXF3YXU1VExOb19pa0RBWExxMkk1RjBSOGVvWTBfc1BSSUlDNzgtaGlqVXJiR2hxUUFhcnZadFVpMnFXMEtXV0d2YTZNTi1qMjNoNXFvVnp3NUpRbksyeWZjemNRQ3VxZTJTeWRRakU?oc=5",
+     "data": "2026-12-07",
+     "pontos": 4
     },
     {
      "fonte": "Notícias",
-     "texto": "Procurando emprego na mineração? Veja as vagas da Vale com inscrições em dezembro - Mais Minas",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSllESDI1a1B4OGhETWxITWVTR01qdWNydGVrcS14SlVES1htNnB2WVMyTHJ2SFIzaGhuYTVqTEk0UHJlUFNYaERpUy0zdUlvUEh4QXhlR1BMQ2d2REw4N2puWGhnNmpGMUNhS0FUUDNvNTRBVUVjQzc4S3FrOXVxNE0xM1pFb2xpLUtpUm9TeV9OaFM0QlNCODcwdU5Dc19PeG1VLWUzcDJQbzROWXFtd056aUhyUGJpaDVpaQ?oc=5",
-     "data": "2026-12-06",
+     "texto": "Vale a pena tentar conter a expansão do funcionalismo - O GLOBO",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ3NaUUpaM3Vid2hYN0ZEWEhVdkRRTUh5ZWN2MU5hSUxnVXJKNmlaSmQ2MldBY1UydkQtYTRsVS1ucnZ6ejd0Nm9YMmlaU0dBUGhITHRhTE9QOVpYdno0aTFXNnQ1Q1lXOGVJc1UtSUdRaWJaZ2Uyb09saEhJX2JFQkJhNWpOTEg4VXNFY0QyeDFNVWJieWxSanRwWmhkd3p0MDl2b0RicnlwMHZtTkZmdGozTElZeFpM0gHHAUFVX3lxTE9ZX25rb003VDZSQk4xcEZnY0dyQ2N1eTdENHZYMnFkNC1nZFFpX3RmTjZvODJtaXpLRGx4Mm1xY0htOWxoTEpQZWpzNFBEQ2VjMW53QkdqanE2WHZTaTVHa2pMbmZPMVRkSG1rZWVJTW14NENTRlBLZUx2cFZ1dVQtM0t1clNWOC1ZQy1IU2RPc0stNW1YZkRmTFFfMWtvM2pfS2hEM0ktd3JFakpGQkI1MVZOeHZtUHBtYUFIYk9vSW00MTRpWU0?oc=5",
+     "data": "2026-12-07",
      "pontos": 3
     },
     {
      "fonte": "Notícias",
-     "texto": "Míriam Leitão: sindicato detona Globo por demissão e corte do vale de Natal - Jornal de Brasília",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSVN4MENVRWlvVUJzQ2Fwell2dkFlcE51SlkySGN0UWlHWDlUX0lHYWdOaUEwQ2hUNFZnX1ZCZklZYUE3UzhtVDlueG1zX3EzMTNERW4tWDhZZEtRbnVsZmdRWlFqQkdRT21DLU5tamEyalZ1c2UzQldlYzJ5NmMwMVZCa2syN3BPM1VjVWFGWUVIS3hkYm9LOExCX2JrZk1ZLUxvTElsNFlpdkJnR1ozUXJBOFRtc29XSWNCVlF1UmFyVHZZdk5VR3hlWGhmTkNW?oc=5",
-     "data": "2026-12-05",
+     "texto": "Vagas na Vale: 40 abertas no Brasil e 11 fecham hoje - folhadepatrocinio.com",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NS0FHVjhydTZ4Vm5FMlZJOWlidUFOcmNJQk1CbmdEX0pPZlhKMkEySkR6SEZkdzkwSjJaWWdUbDQ5a2VsR0dCWXFKUGlFRjg2NWllemxsejY3MTUtbWppSlA5WQ?oc=5",
+     "data": "2026-12-07",
      "pontos": 3
     },
     {
      "fonte": "Notícias",
-     "texto": "Amor aos Pedaços avança no Vale e busca novos franqueados para expansão - Band",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeUE0ZHlHM283M18tMzI5eWdaOEZ2V2VNTFN1U0w5MGZMNTEtWXFxQXM1cWR3TEFBdUQtUVJmQXZFdG5aankxNU9kZVZZeUk0clJabWJVOU9sMGJWYTB0WmlkQm80VG44UW5TckJvWDZwc0J4Zm1XVXA2VFFVNmJWNUlpWjU5N3FRTFJIZTV4SWZaTFp2aHVzcFRwdHRYUFY2U1JraWNQcw?oc=5",
-     "data": "2026-12-04",
+     "texto": "Atenção, candidatos! Construtora Vale Verde realiza plantão de vagas de emprego em Itabira na segunda-feira (7) - Itabira Online",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPazg1Q1FSMElIT0F3aFZLU0tpTmUyelJZUndqZG14eTQyUFhaSjFabl9NZ2lBMTdSNzRwTVRDOU9uRDRMUEl0WlB1cExFU1d4dHJzdV9TSUE2V3JjbzJaWTZqeGZSdU5TbVl2Ui11TGNlTjNpV3lfMmxUVXN1Q1oyc1VBVXFqZktCMGh1bmw1SGQ3b0tLUTBUeXd2OGJ4UzFIQVVoYW9rTktZWWxGTVBDWVBqRFEwZ29qOWFTQUR2LXQzMy1ZZVZDbExMYnZzbjh3U09WZUpTRzdlVjcySndhT01R?oc=5",
+     "data": "2026-12-07",
      "pontos": 3
     },
     {
      "fonte": "Notícias",
-     "texto": "Ranking da CBF vale vagas em torneios e RN fica no 15º lugar - Tribuna do Norte",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYVA0TDJBNjkwcE02MHRiOWdMZmdaTEdpb2ZlMlotMDc4c1dqOXZNZ05pTE03ZWJXOFRnNFJBYzhIWEtSOXdNeElQcHc2TjZmbXpnaVFKTDFzNEpESE1OcGwwQnNtNkl1TkRILWNsVjJQa1pTR0NwbHRzVlB6Vmg0Qk1YdVMyeFV2SDBNQ0Y5Rml2YlFfSHNFZFF2WGxHdnhuNFE?oc=5",
-     "data": "2026-12-04",
+     "texto": "Fundo de minerais críticos com Vale e BNDES capta R$ 400 milhões e mira R$ 1 bilhão - Portal IN - Pompeu Vasconcelos",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZW5ZZld1MlZSRkZVaVNNRzBaNmpIT3pnaV9zeTc3TDlhTXg0cXA3Z2tOc1lPLU95VUVQOEtxa1p2QXg3UDZFN2djV2JCQVd5ZHJDVkhWLTBXZ29Nb2hiT0NXczRhdlIxb0NWQUgxMlVqajgzMEprejVsZFpqMTFPQVc4WGo4Y3JxdXVnUUNPN01pc0szWkhDZ1ExM3ZrcXBrZHhUN0JpZEdrVWxhZ3NaVlZIcVljOFVTSlJB?oc=5",
+     "data": "2026-12-07",
      "pontos": 3
     },
     {
      "fonte": "Notícias",
-     "texto": "Ipatinga confirma contratação da Copasa - Vale 24 Horas",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN0JLX1FMcFVPRTdNV0VBZlMzSlo5U1Q5YkJ5NE9HaFV6RmdCUVVIeDkyQUFQLWVZODJUeU1rbzFialBFLU5ZNkpJY1EtNEpMM08wMXFmbVJNa0p1bWhzdXo2Yy05czZlYWZId1JObzl0Y2dmY3ZuN0EwdjJDRTNCdXgyNFVnWjg?oc=5",
-     "data": "2026-12-04",
+     "texto": "Com apoio de Vale e BNDES, primeiro fundo brasileiro para minerais críticos capta R$ 400 milhões - Repórter PB",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZlcyTkdyMldyWHYtNUdSZFhtd0xRbFEzTm1DSnNLMnR3cXFnQlRKdkZGdHFNay1vN09fOXVwSDBIMENQSHp0bXJqamU1bVdRdV9xR05ud1VOUEFJcmo3a2J3Y1puWnhWM296U0VhUTRRa1d3Skp3eEloWUZoZ0UyOV9XLTlvLWpheUFFcjNCdEpFZDVKLUhpSGx1OHpJajJqOFVFT0pfNVVVSU45YzA5WXdfZUNhS01sbnhlb2dIaFczX1ZHNzlEbDVZVzlROWtoc2lmaTdwTVp2ZUZGMHZ3VlR1OUtsUW42WHJ6NVlEVV9MbDQ?oc=5",
+     "data": "2026-12-07",
      "pontos": 3
     }
    ]
@@ -443,20 +510,6 @@
      "pontos": 4
     },
     {
-     "fonte": "Alerta Google",
-     "texto": "Pism 2027: mais de 8.800 inscritos disputam 2.200 vagas em cursos da UFJF",
-     "link": "https://www.itatiaia.com.br/juizdefora/pism-2027-mais-de-8-800-inscritos-disputam-2-200-vagas-em-cursos-da-ufjf/",
-     "data": "2026-12-06",
-     "pontos": 3
-    },
-    {
-     "fonte": "Alerta Google",
-     "texto": "UFLA abre concurso para professores com 16 vagas e salários de até R$ 13,7 mil",
-     "link": "https://www.itatiaia.com.br/emprego-e-concursos/ufla-abre-concurso-para-professores-com-16-vagas-e-salarios-de-ate-r-137-mil/",
-     "data": "2026-12-05",
-     "pontos": 3
-    },
-    {
      "fonte": "CVM",
      "texto": "Reunião da Administração: Emissão da Opinião sobre a Proposta de Contratação do Auditor Externo",
      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595257&numSequencia=1119963&numVersao=1",
@@ -476,139 +529,153 @@
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZUhNWWVvdlZEcUtYQnR3ZWFPWEl3cW1QVmhyOUNNZV91ZDdyQlJZX0s2UHZXelJQT3o4WDBpTjdLeHB6azVlTDIyVHNWUWtIU1d0STByU0NtZlhSYnFJTGl6amNwRDI1TkJUZlpGVkw5cGpJREp2eHlGbE9Hbm4wa3VRMWpDQ2s3Q1h4ajBidy1LaVFIX2JLOQ?oc=5",
      "data": "2026-11-30",
      "pontos": 3
-    }
-   ]
-  },
-  {
-   "empresa": "Klabin",
-   "segmento": "Papel e celulose",
-   "cidade": "São Paulo",
-   "estado": "SP",
-   "funcionarios": "16753",
-   "busca": "Klabin",
-   "score": 27,
-   "sinais": [
-    {
-     "fonte": "Notícias",
-     "texto": "Klabin contrata financiamentos de até US$ 250 milhões com BBVA e EDC - ADVFN",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa3FmYXpPRzRuYmJ0YTk3ZTBnaW5OejM3d3R2TW8zalQ1TWxHczgwRzZaVWFBeEZBaEJHaVFJU3g4ZFZaXzA5anp0QjZIdUhkNEpMSFpZaERaeXYtZDBBOEJYSFp4UFRpM1ItbGcxNWhZblBTQXVvNWdYeUJScmhUM1ctTjNOODN4eEdueDBKMTZOYzM2NVdiWnhINHZQNWJyM3o3a0NB?oc=5",
-     "data": "2026-11-17",
-     "pontos": 5
     },
     {
      "fonte": "Notícias",
-     "texto": "Klabin contrata financiamento de até US$ 100 milhões para projetos verdes - CNN Brasil",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUjl0NGh6T3luSXlmUk5qVFZ4MjFZeFVUc1dYeC0zTXdYYWoxLVoxR1dicTB4Mk5CcHp0UmgycVFvNlRldVhtRFM3bWZNUWpIaG42ZTR1VFZlMWp4d0Y0X2lUemlTYWk0MUZQUWRfNnNveHBXT1VGSGc4VHN3QTU4ZXhmTk9TSnVRNWFQS1ZaSkxTYkdXem1SaENuejZmRE84TUdvbUNpVWM0VVE?oc=5",
-     "data": "2026-11-16",
-     "pontos": 5
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Klabin contrata financiamento de US$ 150 milhões com agência canadense - CNN Brasil",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVzRrMU1IMmVWMENiU2Q4VTFpQTluV3ZOZGhYX191bjVVUVNxOU1teHpEQjYyR19kSzd1ajhNd0lPMFJBZC1uYjNYUEhTVEJPcEpTWjgxUjJObDlKUE1UVzNfTUtPdGo5YVkxZmcwbzkybW9FQ2ZGUkRhejFadFdVSGJnSG5pNG9mOXd2LURzZXpqM1BoN2VCeFVydUFSOGxOSFItS29GMA?oc=5",
-     "data": "2026-11-09",
-     "pontos": 5
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Klabin assina financiamento de até US$100 mi com BBVA Por Reuters - Investing.com Brasil - Finanças, Câmbio e Investimentos",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSXZWcmVicS1nTDFwV0lUMWR4VlBkMm0yTmZ6Zzd3d2FuQzBMVVRCYUFKaDUySnVCVUkyYXlDZDJMdnJ0ZTJ4Xy15d3BWZTNWX0luTlREWW8xRUE1dllqVXZ2NnhZdWk2VnFYaWhLOXpZUHBsUXI5M1lhNEtWVUVuSzZ6RVVkREJBQUZUazNSblJRX3A5SzUzUmdNNEFmMG90TzVoS1lWUXE4WUkw?oc=5",
-     "data": "2026-11-16",
-     "pontos": 4
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Barsi não vende ações da Klabin (KLBN11) há anos: filha explica por que a família mantém o investimento - O Petróleo",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNmZXa0ppR1NQbDdzLURYa0J2cENVSWhqNm5kSC1WVHk4TkRGN3JWSFEzWmJRR1dqWEtrTG9MSFhiTVlXNkVzT1lUZkhJUDFoTTlsdXZSb2ZUWEpmOE1BUmVkVlNYUnRhQjhHM0VsS3VVdE1Pb1ZWeXhXdUUtWHFfRWVjeGpqTHNrNXFQU1pySmM0TzRaaHBybFA3eU1veWc0V3ZOY205bmZIbFZPSGtvV29kb2J4OXhJeklQNXAxTFJoTWZH?oc=5",
-     "data": "2026-12-01",
-     "pontos": 2
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Gigante da celulose, Klabin recebe financiamentos de até US$ 250 milhões com bancos estrangeiros - ND Mais",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNak1DbmxpY0MyQ3ZJMS02LTlabElUNU5wMjIyTi1OWG1Ca0tURTdhSEFDMUVteTdYLTF3dnN1dWRWZ2Fhcm5QdWFtMjJiLVY5bzJCa3dSUUNjZVJxVUJPa3VTVGRGMEtlaTZPZXdpQ0JPeGJ2TnZPczFTRDF6SFNoWkZySmtuakFkLXdwbmhUS1YtS0l2ZmRyRA?oc=5",
-     "data": "2026-11-18",
-     "pontos": 2
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Klabin (KLBN11) assina financiamento de até US$ 100 mi com BBVA - Investidor10",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEhsckRvMVlEcVZQUDZTZUxYaEE2bFFBSTZKTkZaS0dleXpBc0pIUlZHODdNdVAzMU1CN2lpcGVnWmpWbmN0clppYXRuRXBpM2JabDQ2T1VDa09RdmtKSFBvVkY2dnJZZ0VPZk0zVUVPRzFSR1RLUVJHTVZSTndBYlFzUGMwRGx6SWliSXFTRkh4aWFRWHZaVjZkMTVuMFJSaUdTdm9zWG3SAa4BQVVfeXFMT204Y3lDVFVsZXVKZm1mYVRGYXdXVGdZNTZpazF3SjJGa2ZXUGVMNHlXZDBQVDRKcnBnblNoNjh0dW9SSk9RUTZhWmVBRGJPX0pVQW55Qkh1blFfbHozZDdBX1oxSHN6VUNpYnN5UmN3M1VJVzY0Sm9nbnY2ZGNwd2NZRDFpcGExZTUtS2hvSFotdXd5Qy1XTGlMNHlKdllzWGZxTFVoLTc4S01XOHdR?oc=5",
-     "data": "2026-11-17",
-     "pontos": 2
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Klabin (KLBN11) fecha financiamento de até US$ 100 milhões com banco espanhol; veja condições - Guia do Investidor",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN1hsZUkyaHV0M0pDNjl6Y09IVS1rNmo4YjN4RnBMVmJDN19teTZIWXc5Q1RoS2NRWW96N0ZxYm9SOHJTSzJzcXB1b1hQX0J3YWZuTEd5YnhTX1JILTdsVTR4Ny1Kc2w4bFVOR1RjWFA5cktRNWdidmhpRmNBZTlhVzExMzljdnhQMUJENmowV1dmZmNiZ1hrMkxxYndjMWFXbFVTYkFNc1BrSElBNXdLb0xDamQyalhsSXlBN1NkWHpabWZxTlZkNG5n?oc=5",
-     "data": "2026-11-17",
-     "pontos": 2
-    }
-   ]
-  },
-  {
-   "empresa": "Bracell",
-   "segmento": "Papel e celulose",
-   "cidade": "São Paulo",
-   "estado": "SP",
-   "funcionarios": "9802",
-   "busca": "Bracell",
-   "score": 25,
-   "sinais": [
-    {
-     "fonte": "Notícias",
-     "texto": "Três Lagoas em destaque: Bracell anuncia investimento de R$ 700 milhões e promete transformar logística e geração de empregos! - Rádio Caçula",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeUQ5c3Ewb1gzWk9IdXZCdTFQWlRNSkFpMHpIZTl1aFZuVzZhR21Sd1hMSmhQeFhLbHBwendIaGwwZ2N3QmFoeG5hclczQmx0YXEwcEpJekh6NlNpLXY4X1RaVW9QaWQza2haZ2xvR0F6cXVZSDEtaV9ZbWsxbEhUVVN3Q3IyeWRJZFJzQlZ5VXctSDRFMlE1Zjd6YklEMFpGU0FqZlEtRmREWEVDaC1QWWUyY3FDTHpmV2JCOWlnaU52Q0JaTXJ2QVZqdW9BSEdCVnhOSXlSQmpJcXh5S0VtRDNjcV9DYm16a0Jz?oc=5",
-     "data": "2026-12-03",
-     "pontos": 5
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Bracell anuncia investimento de R$ 700 milhões em porto em Três Lagoas e prevê mais de 500 empregos - Rádio Caçula",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNDczTFZfY2YyTTduSkQ0ZVRETnYwM1FucFBQbUI0RkdRZXJiT016eXd5aVBmaElybHlnX3VIUS01WklOTWg4Mk1NXzBPNkRUTDYzUF9NQ0FWbXk2RHEtMC0wR1plRzFxXzFmSzdLaXUxWUpGWHFKNHpTY2FRdTlvY1NlZEwwOE1QeGpIVkdEaUZodkd2OUJRZ1VOZmNWQmVkQ0xQTU9ZcjAwaTROUmRmQ2ZoYlVhQ0tvWGpvSWF6YmF2UGI1UjJUSkx3?oc=5",
-     "data": "2026-12-01",
-     "pontos": 5
-    },
-    {
-     "fonte": "Alerta Google",
-     "texto": "JSL abre 239 vagas efetivas para motoristas de tritrem em Três Lagoas - Castilho SP",
-     "link": "https://castilhosp.com.br/jsl-abre-239-vagas-efetivas-para-motoristas-de-tritrem-em-tres-lagoas/",
-     "data": "2026-12-06",
+     "texto": "Oportunidade: Gerdau e Sine Congonhas lançam vagas com e sem experiência nesta quinta-feira - Correio da Cidade",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYnAwMWg4ZU16VUNINHI3R1lHTnJwTkFUZzZ2RzlZTHBNd25Bdm9lNVdwSEM3eFZ3Z1hzb09JMGxnRXNUWUZhcktQWThfZERXTlpqVUc5UzBzeFZfWEU1TzBQb3JjN1IyeUZPc0Q4dm9yUmg0N1hzMC1sSWFsSjdfclZEVkhkWkhzR0UyLWluYzJxYkRtSkVKb3JSMW5fZ3ZHdGFsQU1RUWxSSFBLalBuQjY4X0JBZWFsby14MHBqY0JEcU1xRGZxMFBRTDRnNkRtWG9DZFZpRjRQQW13bnc?oc=5",
+     "data": "2026-11-19",
      "pontos": 3
     },
     {
      "fonte": "Notícias",
-     "texto": "Licença ambiental abre caminho para o porto da Bracell em Três Lagoas - Hojemais.com.br",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa3pPd05JWGVsaDRGYXAxazdFaG1rcWxFOU10NmtuTy1uU0gxQnk0a0N4NG5uY19ZeUNRTzlUbEhMWmZBNVBOUkFTQllkS0NIVEEtXzViemJFODhMOVlUWmFHd0dtRjdwQ1RuMV9WSkpQbGlNbEJ4MDFZVjdaTXl4OXNLQUNqdXBtbVU3eUF5QWdFcVJkQlpMdGEzWkRQOUFsdy1aY3Y0NGk2Sjc1M1h3Rmo3UWk3UE5UdEN4U0RjTmpmb0RlRlE?oc=5",
+     "texto": "R$ 3,2 bilhões e capacidade prevista de 5,5 milhões de toneladas por ano: expansão da Gerdau em Ouro Preto segue em testes, e o destino do minério excedente continua indefinido - CPG Click Petróleo e Gás",
+     "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNdkVEYWN5Q1dlMmN2LWhjYV9qQXN5Q3ZBNmtpc1pIb2lnLXV3cGJzVWRrcFZ6LVhCSXhwX0JGMGlOS1FtMDh4M1VJdkxETXFPTDZQUk5VTERVMXM0R3FNUENjWmpaeVh3SjhqSWpFc1VHV1dvSU56aG5LekF4RFFseEZJcm1aUUJEakdnV256dzV0ZndZSEJMZ0VqdDJtLXMyZ1RMY0J2LXpzX3VVd0FYWHZzNmZnNGdyZ25QMGNXSU0wdl9FdURWTUVocXhTSlFDUjhsb00zWjdBc2ZUMGszU2czWFRkakt6endObkpBQ3NKQS1NLUZDWklzcHNuU2hnQW81RXI2Z1l5TGFxbEtBUDA5dnRxTHpoUzlpUlN5RHJhQm53dWN2bzQ0bUJBSDlZeGRrNw?oc=5",
+     "data": "2026-11-12",
+     "pontos": 3
+    }
+   ]
+  },
+  {
+   "empresa": "Solar Coca-Cola",
+   "segmento": "Bebidas",
+   "cidade": "Fortaleza",
+   "estado": "CE",
+   "funcionarios": "21272",
+   "busca": "Solar Coca-Cola",
+   "score": 28,
+   "sinais": [
+    {
+     "fonte": "Alerta Google",
+     "texto": "SINEBAHIA OFERECE 97 VAGAS E EMPRESAS CONTRATAM NO OESTE DA BAHIA",
+     "link": "https://www.seligabarreiras.com.br/sinebahia-oferece-97-vagas-e-empresas-contratam-no-oeste-da-bahia/",
+     "data": "2026-12-07",
+     "pontos": 6
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Solar Coca-Cola abre 31 vagas de emprego na Bahia; oportunidades estão distribuídas em 13 cidades - Empregos na Bahia",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEODJUNFFtY1VqM2dweTlUb1N5d2pxNGFMeXVOTWJEMGg0LUtpeGdrLUZQLTA2VDc5TDZ1Ukxpb0N2a2lEdnlGYUtQMGwwblZpajlMVkN4VHhacl9RSEZISEljdXNvWEU5WDhBZFF3?oc=5",
+     "data": "2026-12-03",
+     "pontos": 6
+    },
+    {
+     "fonte": "Alerta Google",
+     "texto": "Supermarket inaugura nova loja no Engenho Novo e reforça expansão no Rio - SuperHiper",
+     "link": "https://www.superhiper.com.br/supermarket-inaugura-nova-loja-no-engenho-novo-e-reforca-expansao-no-rio/",
+     "data": "2026-12-07",
+     "pontos": 3
+    },
+    {
+     "fonte": "Alerta Google",
+     "texto": "Processo seletivo do Santander traz 290 vagas abertas no Brasil - DOL",
+     "link": "https://dol.com.br/noticias/cursos--empregos/970371/processo-seletivo-do-santander-traz-290-vagas-abertas-no-brasil?_=amp",
+     "data": "2026-12-07",
+     "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Solar Coca-Cola abre vagas de emprego em Belém e Região Metropolitana - DOL",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWlZoWi04dFE1akdJYWZPMDVOY09pVkVnTFB1T3dFUURsWWwwVjRyTkxDZmRNS3o1UTNFcE1fUl9WM2NKSkp6Wjc4em03ZGVhajhnOXRnb1drRHpiYXNxT29VSUJFZHA0cjkzUnhXZFVmTjhYZmRuU3NnTmVBYWpSSS1pU2JIY2NaQ0ZWV0U5Z21PM3FsU2JVZGl3Vk4xRlU4aDRITGZLa2dSNXhRdXZwMFRMQnZ4YjJjczFhTGJ30gHGAUFVX3lxTE9QUGVUUHNlY2t6bUhVMGZvWTJySzB5dnp4dEJwMkx5VFctcjhPejdWajhWX3RYRGpqLUZXM19aaC01ZVNSdExIRDlxVnFtdW96TlcwcGR1VDlLS29jTjRval9IM3FNZUNZOVBEM2pFR3RodWN0SjhuWnJGT1NZMlVQRmRiRUhiYVZUZjhyRDlua1oyNWtXQnMzdW1sUnQtYlJYNmw0TnNyaERVQnZ1UXkyR2tMNnFfWmluNTkxM2t4ZFU0alNRUQ?oc=5",
      "data": "2026-12-02",
      "pontos": 3
     },
     {
      "fonte": "Notícias",
-     "texto": "Trabalhadores de Três Lagoas (MS) podem disputar cerca de 200 vagas na obra do porto fluvial que a Bracell lança em 1º de dezembro no Rio Paraná: o terminal de mais de R$ 100 milhões vai levar eucalipto de barcaça até Lençóis Paulista (SP) - CPG Click Petróleo e Gás",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNlJCdklPTkV1OWl6d2VKQXBBc2lGQUwwbFFZT3B1bzRvSU01dms5Wk5KdDBjS213bHlZYTREWEthUVVXc3hhcDFxY2hqRF9GZlV1REttQmlDRGlOOXNQMXhkeVM3Q043c3lrQUMtU0wtckVsTDByTHhQYTltWEVCWVgydVRUbzVjRUFCOXR6NkJzZXdSWmhNeW5DZGV0TDg?oc=5",
-     "data": "2026-11-21",
+     "texto": "SOLAR COCA-COLA ABRE VAGAS DE EMPREGO EM FÁBRICA DE SIMÕES FILHO; VEJA CARGOS E COMO SE INSCREVER - Bahia Econômica",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcmtDUW8xb0VLSUJteXhXY0JJbXFWZGpBTEFDUUdLajllV2xwNGhxYVk2dU1tMHdOUWtibUFLREwtRDBIRnRUV29vTlhJZnlDSFQ0UmVIRUF3RmhFSV9zSjBRV0dPSll3YkJiVkVldVM0UFFGVVpsZDZKczFXY2hEWG53X3hWRHhaQm4wM2lTcjFrWkJNckdueU5Dc1ZGZ3hieXgyVUZjVklFOWVzRGJIUnVqTWtLNVYxYlRua2M0TjdJLUR6Y3h0NlJwdkZvWi1GV05pTzhmZzUyajRjMkhHZFhQWG41cW40YVE?oc=5",
+     "data": "2026-11-18",
+     "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Amazonas tem 1.095 vagas de emprego no IBGE, Sine, Eneva e Solar Coca-Cola - ncnews.com.br",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYTR6LXltQjUzSXEyeXk2dzBiR0Z4c0pDLUtFUlpvdFp5X0M4X0k3ZWw3QXRMQ0ZCeHd5WjA1V0ZpWHQ0Z3gxWXdiLWZXeW85Zy1hVGJNWjctYVFxWDBMbHNkcWl5ZVMwbXIzYTJxNVQtZDNLbzNKdzRxN1ZVX1R2SUhNa3RSdUJhOE1XUnhZb1Vxb00?oc=5",
+     "data": "2026-11-13",
      "pontos": 3
     },
     {
      "fonte": "Alerta Google",
-     "texto": "Bracell avança em projeto hidroviário com investimento de R$ 700 milhões - Jornal diadia",
-     "link": "https://jornaldiadia.com.br/bracell-avanca-em-projeto-hidroviario-com-investimento-de-r-700-milhoes/",
-     "data": "2026-12-05",
+     "texto": "Solar Coca-Cola usa caravana de Natal para ocupar o varejo local",
+     "link": "https://abramark.com.br/inteligemcia/noticias/caravana-da-solar-coca-cola-passa-por-mais-de-60-cidades/",
+     "data": "2026-12-07",
+     "pontos": 1
+    }
+   ]
+  },
+  {
+   "empresa": "Seara",
+   "segmento": "Alimentos (carnes)",
+   "cidade": "São Paulo",
+   "estado": "SP",
+   "funcionarios": "23143",
+   "busca": "Seara",
+   "score": 26,
+   "sinais": [
+    {
+     "fonte": "Notícias",
+     "texto": "JBS/Seara está com vagas abertas para contratação imediata em Itaiópolis; confira os cargos - Riomafra Mix",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVVNQZmt4OG8xWWd0Mzk3RXphU1U5T1Y5UzloU0NFNjBPQm03UzVpTUtLbzVSNlpUTzNlRG1paUMxdzRQUG5JS2x5bE1Ud0ZuTXZ0RWhQRWFaWS1pOWowdFZMZUlucWZDeGdDOU1xc3R3eUtiWklhUWpkQVBzOWZqZTZBai1uUmFDUHBmeTNuaVdmX1QyYU1mSmNYUVJXMG1HZlpJMEg1WTRZRGg3aVN3d3V0bWQwbGFmcXVOQUN4MXVkMUxLUUpoR2o0Qm9EZTBJ?oc=5",
+     "data": "2026-12-01",
+     "pontos": 6
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "JBS anuncia centenas de vagas de emprego em fábricas da Seara em Santa Catarina, com contratação imediata, oportunidades sem experiência e benefícios como plano de saúde e participação nos resultados - CPG Click Petróleo e Gás",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQ3lxYjI0Tmp4ZFhsNlEyZWhxMFVwSGY3eGZqZVAyNEIyb2ZmaFZfQjJCN1A3dnpVY1RJVjJrVWVoOEFTNjRkem8wcngwemhGRzdPbkQ2SjRmekc3dFhNNHBvT2pyMGc1OXAwNFF5UzNhTDBVQkxGU3F6MG9uV1VfNVh0ZWdDOWJoemlDelV0cDU4M0Q5RjRLUml4X1RzRkdrSmRpQmt6LVZnZTRTcUV1NWpIUDRvTmZYbFkwQV94NXlvcTBsalBtMlMxYkJybUx3N094NVFDV0VjdndlcmxqNlZMY2x6LWdJMnlpOEVZbzRXYURhM0xVU3R3?oc=5",
+     "data": "2026-11-13",
+     "pontos": 6
+    },
+    {
+     "fonte": "Alerta Google",
+     "texto": "Niterói, Rio e São Gonçalo têm vagas de emprego em seis empresas; veja cargos",
+     "link": "https://cidadedeniteroi.com/empregos/niteroi-rio-e-sao-goncalo-tem-vagas-de-emprego-em-seis-empresas-veja-cargos/",
+     "data": "2026-12-07",
+     "pontos": 3
+    },
+    {
+     "fonte": "Alerta Google",
+     "texto": "Confira as vagas de emprego da Agência do Trabalhador para esta segunda-feira",
+     "link": "https://tasabendo.com.br/emprego/confira-as-vagas-de-emprego-da-agencia-do-trabalhador-para-esta-segunda-feira06-12-2026/",
+     "data": "2026-12-06",
+     "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Seara recebe trator e equipamentos agrícolas com investimento de mais de R$ 466 mil - Lance Notícias Seara",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMW45QlFyX28ycjd6bVktMS1mbEhKRWs3YnpQbHgwSElxYUtWdjZsdHdRQ0hGcGZzTVBNMHJBaFU0UHRlOEZpeHFiNk9VZEJBMFluTUJoWDVnQXppWDVhbmhqRHhBVkxvRDFrX2tvQVc5QkFmNHBDR1hxU1k0aXc5eEJYS1JmX1hTc1RuNjVTMXlER1Fyd0dmaW1LSUd5TEN4Uy1STzRsZ0VsOU5HMnlDTlV2VTdQak1vRUNSMmJuX3otZw?oc=5",
+     "data": "2026-12-07",
      "pontos": 2
     },
     {
      "fonte": "Notícias",
-     "texto": "Bracell avança em projeto hidroviário com investimento de R$ 700 milhões - Hojemais.com.br",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYVhleVdwR2tISG12TkFDY3B0TUFkY3VYeXN3b0FtVFBTdlN6NFVHNjJxSDhlbEVzLXF5ZTdCVVF6ZWd1OGktX3FsYlE0cnUzMnBZZ1VFdWNTSVRocjAydHVLODlvbUttMWhLVW5RS3pJd0pBZk1Kd3BjNjdvVHA1UmpPd09OalFPRkdwQWVMNEszS0VxQ0FHNGFtcGNUQWdHbmZicTZwQVpqMTV1NnVfSU8zUlhwaE9WN0VBbmx2QS03WlhFLXdr?oc=5",
-     "data": "2026-12-01",
+     "texto": "Tribunal do Júri condena mulher e homem por matar companheiro dela em Seara - CLICSC",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5VklicHNsY1BVel9WeTJKNF9yRUJlVm81VkhhSEtqWHBtTldTTE91UWFPNlRhSlBMUTF1aC12TmFWbEpGQ0hFczNValgzX0w5cFM3Z0pCSXpoaHpuYmw1NmRIUTA3MU40aU5oQ2I3Qng?oc=5",
+     "data": "2026-12-07",
      "pontos": 2
     },
     {
      "fonte": "Notícias",
-     "texto": "Bracell lança pedra fundamental de porto fluvial com investimento superior a R$ 100 milhões em Três Lagoas - Rádio Caçula",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdGhxMUNLN1Y0elNNODZpUG5mY1UxUHh6WHdJWEotdG1TOUdwd2lKVmJTdFNQRUhnd2NfenYxN3ZiUlhwaEVWaS1hUUlpTURlNkl5YXhfanZYQ05hc1RVYzhiUlBsQWhWREI4RG1GVU1VNnZlZTVsN3hHY1FqSUl2UmVON2plNmJTSGx2THN1RUxpa2l4SkpGcEdWYmRXM0ZIX2c4UkhuaXdXQW14QmZIaUROd0tkVHhyTVBrTzNkbXlKNHZNWFFSMnBYQlIyNWFhVE53?oc=5",
-     "data": "2026-12-01",
+     "texto": "Júri condena dois por matar homem enquanto ele dormia no sofá de casa em Seara - Oeste Mais",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObEhyejVPS3h5Z2JMNG80akstRFUwc2ItZmlrR2tnZ2l4TXdQd1BIZE1KSkdxdDBRbGg1OG9VVTc5dWtvdFRueU9QOWNMZUtpVkc0RFl2SHpmNFVoTE4wMGVLR3R6bFRORmxXTHhrS0dPb3JFRWI3UEU0UzhlMHN1aTJ3NVUyRFpONjNYTUNtUVg2S0FwMEhrNDhrVHh0QkdCbzJDaV95TXI0Nl81WGFTWXdlRDlSQWtNcEtSbXBxZTJtQQ?oc=5",
+     "data": "2026-12-07",
+     "pontos": 2
+    },
+    {
+     "fonte": "Alerta Google",
+     "texto": "Seara recebe trator e equipamentos agrícolas com investimento de mais de R$ 466 mil",
+     "link": "https://lanceseara.com.br/noticia/mostra/seara-recebe-trator-e-equipamentos-agricolas-com-investimento-de-mais-de-r-466-mil/",
+     "data": "2026-12-07",
      "pontos": 2
     }
    ]
@@ -623,16 +690,23 @@
    "score": 24,
    "sinais": [
     {
-     "fonte": "Notícias",
-     "texto": "Cervejaria Ambev faz evento sobre vagas para PCDs - Jornal O Sul",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeERUME80TVduUG9YTDY0Wk9yY2pBTWgzZFdSeW9EbEU1OHd2ZXl4NjJrOXhJaUZiOEI0Q1k0bzF0VVFJZUdJLV85d3hHbkRqcjBiTDZteXpMUDJKM3hLRXBqTV93Qjc2bi1MWnhOd1VFRkdRQlBNZFo4cVBDWmJMUFhVXzZvLTVKT1c0ZThXX0fSAYQBQVVfeXFMTURrcVcyemxTc1BKN0Q0Vjlpbm1STzQ4Wk8xYTJGOVVJaEozRmtacWNXU3c5Tll0V0lUd0ZEaU1tbGI4YU16RFVFSEpHMkZJeG9zWGthYTFLbFFsR24tazhlUnV5NWIyOGZhVHhwNTRZQTJQSmlpWnV3Vk1LYk9HMzRzVHBY?oc=5",
-     "data": "2026-12-05",
+     "fonte": "Alerta Google",
+     "texto": "Assaí abre mais de 60 vagas no centro de distribuição de Cajamar | Jornal de Barueri",
+     "link": "https://jornaldebarueri.com.br/emprego-e-carreira/assai-vagas-cajamar",
+     "data": "2026-12-07",
      "pontos": 3
     },
     {
      "fonte": "Alerta Google",
+     "texto": "CIEE faz seleção para 49 vagas de jovem aprendiz com oportunidades em Barueri",
+     "link": "https://jornaldebarueri.com.br/emprego-e-carreira/ciee-jovem-aprendiz-barueri",
+     "data": "2026-12-07",
+     "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
      "texto": "Cervejaria Ambev faz evento sobre vagas para PCDs - Jornal O Sul",
-     "link": "https://www.osul.com.br/cervejaria-ambev-faz-evento-sobre-vagas-para-pcds/?noamp=mobile",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeERUME80TVduUG9YTDY0Wk9yY2pBTWgzZFdSeW9EbEU1OHd2ZXl4NjJrOXhJaUZiOEI0Q1k0bzF0VVFJZUdJLV85d3hHbkRqcjBiTDZteXpMUDJKM3hLRXBqTV93Qjc2bi1MWnhOd1VFRkdRQlBNZFo4cVBDWmJMUFhVXzZvLTVKT1c0ZThXX0fSAYQBQVVfeXFMTURrcVcyemxTc1BKN0Q0Vjlpbm1STzQ4Wk8xYTJGOVVJaEozRmtacWNXU3c5Tll0V0lUd0ZEaU1tbGI4YU16RFVFSEpHMkZJeG9zWGthYTFLbFFsR24tazhlUnV5NWIyOGZhVHhwNTRZQTJQSmlpWnV3Vk1LYk9HMzRzVHBY?oc=5",
      "data": "2026-12-05",
      "pontos": 3
     },
@@ -641,13 +715,6 @@
      "texto": "Ambev abre seleção para vagas em Barueri, Carapicuíba e Osasco - jornaldebarueri.com.br",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjBDcm1SRURLaUlkNmhGTVdLVDY0UEVGTVJzazJxZlhUYlloYTRfZjkxcDdzcTRWLVg4WUZOa0NEQmNXVW9rZ3lMZGc0SVNDcjIxOWVoOE9OMXE1Vk9xbmszc3lWRktjcXR3bFlzdXFRUkN5LTdBNGlEMG9mTVNOY3E0QXNBR01mNlVzaTNtN1g3RE0zMG9LVUliMnlBTy1hMldXSWgtdEM0MTJHRXduOA?oc=5",
      "data": "2026-12-04",
-     "pontos": 3
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Ambev, Prezunic e outras empresas oferecem empregos em Niterói e no Rio - Cidade de Niterói",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOejBERlJuQWhTVDVTbUJ0QkFuSGt5STdkZUlhRVhPUHUxMThNbE45eF9LX0lOVXlLV2t4R01IcTJiMzgwVnI0TTdOT0lZRG5RXzV6WUprZ2VnYXAyX0ZOVnljbXhWNjg4ODE4NHpUY2x5TkRTZ3NvQWRSSGhZekRsMVRlSUFCUGNlX19jVXZzendQTThlSHd1VUNRVFhxQmJ4ZFkzYllNN2NMSXBk?oc=5",
-     "data": "2026-12-03",
      "pontos": 3
     },
     {
@@ -691,9 +758,9 @@
    "sinais": [
     {
      "fonte": "Alerta Google",
-     "texto": "expansão turística e conectividade aérea: cabo frio recebe primeiro voo da temporada ... - Êxito Rio",
-     "link": "https://exitorio.com.br/materia/3977/expansao-turistica-e-conectividade-aerea-cabo-frio-recebe-primeiro-voo-da-temporada-direto-de-guarulhos",
-     "data": "2026-12-05",
+     "texto": "Fernando Queiroz recebe título de Cidadão Itajaiense em meio à expansão da indústria ...",
+     "link": "https://www.defesaemfoco.com.br/fernando-queiroz-recebe-titulo-de-cidadao-itajaiense-em-meio-a-expansao-da-industria-naval-brasileira/",
+     "data": "2026-12-07",
      "pontos": 3
     },
     {
@@ -733,83 +800,16 @@
     },
     {
      "fonte": "Notícias",
-     "texto": "Latam destaca os três vetores por trás da expansão com Embraer pelo Brasil - Panrotas",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU0EwODBtd0tTUU94TV8tYk10RzlTZEtUd0dZbllBa0VtXzhLMks0N3ROM09DbFZRTF81TXdjNm9iR0xoRTdPSEdMaWg5LWExcVlOLXhmblcta0wtQVNmLUpQZ0xMdS1HZjZ4VW51ZlFXY3Bfa2s2V2JUQ05tV0lveDk4dDJYdzJNTFNEXzQ5Q1JKZFY5dVNTNjdweGNEVDhtVDZZbFFyWjhsQ01RckRCUWRsMlo4THVoY2tKLXlnbjU4RkxNa3JNQTFJa3pNUlpMOTVucWt3?oc=5",
-     "data": "2026-11-30",
-     "pontos": 3
-    },
-    {
-     "fonte": "Notícias",
      "texto": "Embraer projeta expansão de nove vezes no mercado de aviação da China, aponta diretor - Brasil 247",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQODk2SlR0OVdXZFJNSGh5SlVOMnNvX1dBMUlhOUJkc2tmWmtMN0xlVmU1OVJsZ2pub0FYNk0zMnhtNzhtbVNjSVAwVkQzem9wY25JdDJ1d2JHbUVnOEJOQnk2c3hYYkdsSEN5bHpkUTNscTJtSkFQOHhMRHBCUTVtWmM1MDhHTTJZYmJXWmQwY2dBaUt3ZU5wTlMzS1oza25vbVc5Umh5ZmNqdmhNT2R6N2JJWHZ0Y204?oc=5",
      "data": "2026-11-30",
      "pontos": 3
-    }
-   ]
-  },
-  {
-   "empresa": "O Boticário",
-   "segmento": "Cosméticos",
-   "cidade": "São José dos Pinhais",
-   "estado": "PR",
-   "funcionarios": "21754",
-   "busca": "O Boticário",
-   "score": 24,
-   "sinais": [
-    {
-     "fonte": "Alerta Google",
-     "texto": "Confira as vagas disponíveis no Emprega Curitiba - Bem Paraná",
-     "link": "https://www.bemparana.com.br/noticias/economia/confira-as-vagas-disponiveis-no-emprega-curitiba-2/",
-     "data": "2026-12-06",
-     "pontos": 3
-    },
-    {
-     "fonte": "Alerta Google",
-     "texto": "Natal 2026 deve abrir mais de 100 mil vagas temporárias no comércio, diz CNC - Bem Paraná",
-     "link": "https://www.bemparana.com.br/noticias/economia/natal-2026-deve-abrir-mais-de-100-mil-vagas-temporarias-no-comercio-diz-cnc/",
-     "data": "2026-12-05",
-     "pontos": 3
-    },
-    {
-     "fonte": "Alerta Google",
-     "texto": "Curso gratuito de Corte e Costura com 150 vagas tem inscrições abertas em Araucária - Bem Paraná",
-     "link": "https://www.bemparana.com.br/publicacao/geral/curso-gratuito-de-corte-e-costura-com-150-vagas-tem-inscricoes-abertas-em-araucaria/",
-     "data": "2026-12-05",
-     "pontos": 3
     },
     {
      "fonte": "Notícias",
-     "texto": "O Boticário mira alta de 30% nas vendas de Natal com expansão do portfólio e uso de IA - Times Brasil | CNBC",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUjhaQ2p2SElRRmQwbG1pX05oS21iUWR1eFh3ZUxEZ3F3Y3lmVThYbjlRN2E4amlJanRjaG1BWnhjNm1tcGE2Y19kWjhBRGpWRU4wLUpkaVhpN005LW41UEE3NjlXUHcxWEh5ZXVvUnJOZ1I1ZEw2Ym1KUkhjNFR5OXRXYmNGN0ZhQ2d0NVR6YWdvTkhYeXVlRFNUNTljZWRkN1c0dEd2N0VXanhySXJQQWk2Rm5UcDJydFY5U3laOU1paXBCTVY3eVk2MUJjUQ?oc=5",
-     "data": "2026-12-02",
-     "pontos": 3
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Grupo Boticário abre vagas de trainee com salário de R$ 10 mil para profissionais formados até 2024 - Exame",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOY3hEbnVYLTZRemM4cjMzRmN5TkstU1VTT1A1eG80aThQaE5mbWRvcDRkVDRRY18yai1tNkVwdTBZSDBrQldKZDRnT1dmSHBUeDNJM0hpMHNlYU1GNWxkbEl0VXkwejBGSjNVNXN1YUwzZV9vNGs3Ylh6SXFjSlpvOHRPWHI2RDMwYkRUcmdqay1fSGYyNGY1SFQ4SW5BaDF2SUYzMFExLVZHZXNqeGFuSDAwT1EzQWdpZVNHbFdiLWV2RXZ6?oc=5",
-     "data": "2026-11-26",
-     "pontos": 3
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Grupo Boticário suspende projeto de nova fábrica de R$ 1,8 bilhão em Pouso Alegre, no Sul de Minas - Rádio Itatiaia",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVUpjY1B1RldNVHpNS19CNHZMV24xVjlwS3FBZ3R1UGFWSkl5YXZ2UFhyMDc2OE1GYlpxTFplWkVwWktqb3Q1Tjg0RVJReHg5eHdZYmJvYkFIZ1JXdnZ3dWFTQjRFakx4a0dLalhLWTY5Vm1BakRveXVIUnNGc1I4ZEh1eUVwUTJnaVU0SkJfVEVHNWlKdllvcEU1QlpWdlZaUVNzd2NicVBWWW9pZTdyT1FVOGJTSlQ1ZkNzaEFjbWZkRHVHMlIxamtZUHU3LV91c19Tbm9XbmhQUQ?oc=5",
-     "data": "2026-11-19",
-     "pontos": 3
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Grupo Boticário suspende por tempo indeterminado a fábrica de R$ 1,8 bilhão em Pouso Alegre, no Sul de Minas, que prometia 800 empregos e 50% mais capacidade, depois de comprar o terreno e fazer a terraplenagem - Correio de Minas",
-     "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOYlpVOEM2QnpkdXozX0UyaTgyc2pjUGZyYjlMZm5EV3dYblRvR2pmSXkySGYyQ19ocFRjM3ZpQkNtR051RmpvYWh4V1R1Sk9pZWJoc2JkN2t3VzdiWmFaVEtnM29LWjl0cURRNnI5WGZLTWpqSlFYSF9EN01hTk9lZ0xycTZ2aWdUazY5NkhaUk5NYzlEWnAxR1VpV1VTaHZVdW5MdVVmeDhobGdrLXFyc0tOR0t4ZXczN2RJSDJiZ05Ea1NBR0lSQm4wc245TElEeGdrMmFvSHR1dG9NemZIWXFBLXpxVGRlbktfU042QXd0QmRwMFFQM211Sm9oajRGTXdYMDZ3WllzUkN2VXFRdVNRNlJDQU1ub1pjRWNNS2ZBM25ITllxaDlqNzJyS3V1NDk3S2RCOUJxQzNSM1ZydFVITkQ0S3QyT1NvVEx0S1QwSWxnYmhTeA?oc=5",
-     "data": "2026-11-19",
-     "pontos": 3
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Grupo Boticário interrompe obras de nova fábrica no Sul de Minas - RÁDIO ALVORADA",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVXNZaVh0LXdmU0JVSkpfTEM2d0VlLVNrVWRGTkUwSGlBQUMwZTg1WGIwWWJvUFJ3Z0ZGOTJfZlU3ay1RTzJocTRxLWNzSzhwMXZiY21Cek1kVnl5MGNRM25tMWxYcUVuLWlyOURFQU1YY184NlVzOXhGSUhQLS1ESVAwRENmSzAxTWFyUzMxTDZaSlplUnB3clJpQUZZZmJyUk8tZUduT3RWUThnMjZKTEVZbGlKdUhQN1lieg?oc=5",
-     "data": "2026-11-17",
+     "texto": "Latam destaca os três vetores por trás da expansão com Embraer pelo Brasil - Panrotas",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU0EwODBtd0tTUU94TV8tYk10RzlTZEtUd0dZbllBa0VtXzhLMks0N3ROM09DbFZRTF81TXdjNm9iR0xoRTdPSEdMaWg5LWExcVlOLXhmblcta0wtQVNmLUpQZ0xMdS1HZjZ4VW51ZlFXY3Bfa2s2V2JUQ05tV0lveDk4dDJYdzJNTFNEXzQ5Q1JKZFY5dVNTNjdweGNEVDhtVDZZbFFyWjhsQ01RckRCUWRsMlo4THVoY2tKLXlnbjU4RkxNa3JNQTFJa3pNUlpMOTVucWt3?oc=5",
+     "data": "2026-11-30",
      "pontos": 3
     }
    ]
@@ -853,6 +853,13 @@
     },
     {
      "fonte": "Notícias",
+     "texto": "Raízen abre mais de 70 vagas de estágio com inscrições até sexta-feira - GuarulhosWeb",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeF9kcVhnRXRCcDdlMkY1TDliV2gzTWVZMUpBT0lSODFGOXk0QTAyOWVLa1lpd1FpaU9pMXVPMjl1c3puaHZqU200X25xMm9GenJRTnJXUmJjRmVDclpQWl9EWnY0YVNCYVJBSDNtLTU2NVlhODNyd3FfZnhnOF9LN2dxcUdCUUFoTmhIdU1oTmlUektGbnZiVERMWW5WZV9M?oc=5",
+     "data": "2026-11-24",
+     "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
      "texto": "Raízen tem 13 vagas abertas em Araraquara e Ibaté; veja quais - Araraquara Agora",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRlZ0bm1pVFh4NEVXYzRJYTRsUjBhRkdkVWRWQllqMDl1M3FYT0JuUEVidGZEMENhWTZkeEdJYU51Uk5KOVVnWVJaVzJJWEdZRW5NWmdHX05uQUxfWG0xVnItNkliQURiU243SzNMUTRoaExQd1lYRnQwNkdWLTBKMTRB?oc=5",
      "data": "2026-11-19",
@@ -871,12 +878,58 @@
      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNRTNabTJOTndSNlZnX05wVEw2clV4Ni1hdkdRNE0ySHJsbUlJbXNfYXNBanVCU0U2OWM5WDBVYWFvZjMxY0FyV1RFN3FkcFpqZjNkZDAxYmkzMkVDUUhVUTZabWlxeDZ2cDFlTUw2OFdOemNGNEFoRzEybjN1eTZod00wTVY3cTZMNWhFUlZfZzFTczR3SmpwWHdkS3BVU05qOXd2YUN1X1FmOWFCNlUwN1JrQ1VyMFRMQzNjUXJqXzVUOUdQemRxM0FDRU5DTF9YZE5rSFFFSzlIdzdTeThTcFFFbHE0M21xWk1DZWVXTHVndFlveVRqYktHMF9Uc2p0QW03MnJVeFZZTkVfSjRTaEx2ZVNrMGJzRWxCZG15R01sMkxTRS10akl6TjBjXzFsYjR2RQ?oc=5",
      "data": "2026-11-13",
      "pontos": 3
+    }
+   ]
+  },
+  {
+   "empresa": "Eurofarma",
+   "segmento": "Farmacêutico",
+   "cidade": "Itapevi",
+   "estado": "SP",
+   "funcionarios": "9887",
+   "busca": "Eurofarma",
+   "score": 24,
+   "sinais": [
+    {
+     "fonte": "Alerta Google",
+     "texto": "Feirão de empregos em Itapevi oferece 1.914 vagas nesta terça-feira - Visão Oeste",
+     "link": "https://visaooeste.com.br/feirao-de-empregos-em-itapevi-oferece-1-914-vagas-nesta-terca-feira/",
+     "data": "2026-12-07",
+     "pontos": 6
+    },
+    {
+     "fonte": "Alerta Google",
+     "texto": "Prefeitura realiza Feirão de Empregos com 1.914 vagas de emprego nesta terça-feira (8)",
+     "link": "https://noticias.itapevi.sp.gov.br/escola-livre-de-musica-apresenta-concerto-natalino-na-igreja-sao-judas/",
+     "data": "2026-12-07",
+     "pontos": 6
     },
     {
      "fonte": "Notícias",
-     "texto": "Raízen abre inscrições para vagas de Jovem Aprendiz com mais de 340 vagas, inclusive com oportunidades em Mirandópolis - agora na região",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOd0xEMS1ZTE95Vm9UeTdrRHhOU21NZm40NllXZHVvZVFpb2dMYjJjWGFxYms3M0xOTzFoRGVTSGF6NTgybEUxVGZXSE51UGk3N1FQTEgzSTVINmtIZEZ2SWNObV9hdGtZeUFkWGg0azZUOGVsVWM4aTVMYmtFZ1RBbFRia29neFlqQzljVGNsRkxMbXhXWmEzMC14cXpURngyUmZlcHJvWm9VNzhpWTNjbUNkeGNfc1VIQm5uNHNWYTNoc0Jhcnk1bldlVmJqZ3o4bENGZy15SDVKS1JiNnJyTVl1clB5ZThIUkZjcGtzQQ?oc=5",
-     "data": "2026-11-11",
+     "texto": "Eurofarma faz seleção para vagas de emprego em Itapevi - Visão Oeste",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQlYxa0hjWnlscGIyd3puYjlVMS1VeWhCc0lhd3Q1MG1ScGExdmg4SUJvZFpyZW5kd3d0WTA4b2t3enVkcFFET1JpS2NnOXcwNHJ2YWFmYXNDR3o1aWNxV2szVEFOelg5VlRVLWk2a3A2ZndLVms4ZzdldEtNTnV1NlZCMnpyQmZO?oc=5",
+     "data": "2026-12-04",
+     "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Eurofarma abre mais de 140 vagas em fábrica de Montes Claros (MG) - PFARMA.com.br",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWi1yUGx1aVd3MXN2M3lOT2pCTnRBMmZMYWplaHRyRFdpQXVnMnNUZzFIQXhLd0VTakVRYkVUUVFoelpCdDk4R19iRkFiWjViN0dKTVdZVjk2SFlHM0NNWVl5WllCUzNSRUE2cWFCbDVfRUVrODE1SGhnbXAzdGVsdGwyQlF1SGdrQ3c2Z0FFa3VkYmJUNzNSNU5TU1A2ejl1QTRuNThfVXN6cVZVUmtWbW1mTWpIdjRPdGsxSk5IM29rMWtX?oc=5",
+     "data": "2026-11-24",
+     "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Eurofarma oferece mais de 140 vagas no complexo industrial de Montes Claros - Diário do Comércio",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WWHRmdVN5NHpBNS16a2JjNGxERy1yT3JacFJ3ckE4TG9WZTRwMDF6dGJHWDBOeHBFdGJmNk1tM1d4REl4dWxaQTgtUnVWbHRyQWJJRGg4SWFBRUxnd1c0Z3I4QVFFZWxjczdfaExETG05UzdkVUl4M29JSnlRSmc?oc=5",
+     "data": "2026-11-23",
+     "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "BNDES aprova R$ 285 mi para Eurofarma desenvolver medicamentos inovadores para dor - PFARMA.com.br",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONUpwd1NFM2pyVllBQlRpTnZaOTBTMEVPLXFGbVZGV3pEMXNfWDdRbGtReXRKeXJpQ0VrekhyRF9hUlNSQm9FUlQ3WlBJNkFfNnZLeGc3eFVXRHNDejg5LU5ZOXFRcDNTbGxYT0hTY3N6c3dKeWpoTGlWOXdmY01sejJ3R3FIUU54ZEZGTUx5RzNUTk5JcGtHb19CRDlNUjFYQWx5MWFReHpyWU5MSzd0T2trQkZsZHQ4RzdlVHpUbFlIZnJhSE1OTTRid3UydXhOc2pCS1hQc09MWXVXZUxkbmtVVQ?oc=5",
+     "data": "2026-11-10",
      "pontos": 3
     }
    ]
@@ -891,10 +944,10 @@
    "score": 23,
    "sinais": [
     {
-     "fonte": "Notícias",
-     "texto": "Grupo Boticário abre vagas de trainee com salário de R$ 10,3 mil; veja como participar - A TARDE",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT2dTMXk4Q2xyQTBUdGYyV25jVXRSWUFsTXF4akFldXBKZWtkZFJRUGdKZFBhV2xfaS0yZ2Q2SGV6ZzAtbTJ1ajFacTJsLVRzME1UTWhkd2w4ZkUyUjVJMUp2eE91Rk83QmZLSUUwZzJyejcyam11aXNVTGdya3RoLWNfWEJSaU1CbkFkVmlLWjZUX0hOZ3RSanR5TFBkdk1oSmRRTnV6eHlHZ3Ntd2JBR3NVUFpSOEJOWDY1Z21TTdIBxwFBVV95cUxOcWhicDhhZF9jVlVXQ0JjZU4tLXctdVlhLUxhajI1ZWtBU2R0SHVlc2RtMGFNVTlaVHVieU95cmY5Yk55N1paRjVoZ3gtZ1VoOGs4NXRQdXRDd1VCSWFlRnNrLWdYYnBLS3c2VDdJdTQ3dmNRdGVfU0V1TmdGVm9qSno4RVNIYXUyOFloOHZMZ2Y4Z0tEX25QLTNheF80SXFLQkt3aUE3LWVzV3FqWkR6eWo1S3VwV3ZTckdDa01UX0N0U253Qk9z?oc=5",
-     "data": "2026-12-03",
+     "fonte": "Alerta Google",
+     "texto": "Empresa de telemarketing abre mais de 1.550 vagas na Bahia - A TARDE",
+     "link": "https://atarde.com.br/empregos/empresa-de-telemarketing-abre-mais-de-1550-vagas-na-bahia-1411923",
+     "data": "2026-12-07",
      "pontos": 3
     },
     {
@@ -949,69 +1002,69 @@
    ]
   },
   {
-   "empresa": "Braskem",
-   "segmento": "Petroquímica",
+   "empresa": "Bracell",
+   "segmento": "Papel e celulose",
    "cidade": "São Paulo",
    "estado": "SP",
-   "funcionarios": "10670",
-   "busca": "Braskem",
-   "score": 22,
+   "funcionarios": "9802",
+   "busca": "Bracell",
+   "score": 23,
    "sinais": [
     {
      "fonte": "Notícias",
-     "texto": "Investidores da Braskem mantêm conversas para evitar reestruturação judicial Por Reuters - Investing.com Brasil - Finanças, Câmbio e Investimentos",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaEhTMm43dTFMRHI0Mzh0RkdVcUZhdmJuVDRGTEtvdFlramJmUW82TTZXNjZvc1J5Y1F3dXNGWnBDV1pPZzZkQXh6UTRmNmswX1lZZlp4bHJkMlFnUnlVWkpMdDh0OTlfR0J5VmwyTEw3RzhvUWx3RVRDcG01Qjh6eVhBS3kzU0F5OVNVWGc3dS04czAyMDIzVi1fZUtlMW5IZWFkZXJPT0FiVkFWMk51aFphU1RKMWNuTzZSNU9tN0hHanZUbWVsQ0h3TUM?oc=5",
-     "data": "2026-11-19",
-     "pontos": 4
+     "texto": "Três Lagoas em destaque: Bracell anuncia investimento de R$ 700 milhões e promete transformar logística e geração de empregos! - Rádio Caçula",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeUQ5c3Ewb1gzWk9IdXZCdTFQWlRNSkFpMHpIZTl1aFZuVzZhR21Sd1hMSmhQeFhLbHBwendIaGwwZ2N3QmFoeG5hclczQmx0YXEwcEpJekh6NlNpLXY4X1RaVW9QaWQza2haZ2xvR0F6cXVZSDEtaV9ZbWsxbEhUVVN3Q3IyeWRJZFJzQlZ5VXctSDRFMlE1Zjd6YklEMFpGU0FqZlEtRmREWEVDaC1QWWUyY3FDTHpmV2JCOWlnaU52Q0JaTXJ2QVZqdW9BSEdCVnhOSXlSQmpJcXh5S0VtRDNjcV9DYm16a0Jz?oc=5",
+     "data": "2026-12-03",
+     "pontos": 5
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Bracell anuncia investimento de R$ 700 milhões em porto em Três Lagoas e prevê mais de 500 empregos - Rádio Caçula",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNDczTFZfY2YyTTduSkQ0ZVRETnYwM1FucFBQbUI0RkdRZXJiT016eXd5aVBmaElybHlnX3VIUS01WklOTWg4Mk1NXzBPNkRUTDYzUF9NQ0FWbXk2RHEtMC0wR1plRzFxXzFmSzdLaXUxWUpGWHFKNHpTY2FRdTlvY1NlZEwwOE1QeGpIVkdEaUZodkd2OUJRZ1VOZmNWQmVkQ0xQTU9ZcjAwaTROUmRmQ2ZoYlVhQ0tvWGpvSWF6YmF2UGI1UjJUSkx3?oc=5",
+     "data": "2026-12-01",
+     "pontos": 5
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Licença ambiental abre caminho para o porto da Bracell em Três Lagoas - Hojemais.com.br",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa3pPd05JWGVsaDRGYXAxazdFaG1rcWxFOU10NmtuTy1uU0gxQnk0a0N4NG5uY19ZeUNRTzlUbEhMWmZBNVBOUkFTQllkS0NIVEEtXzViemJFODhMOVlUWmFHd0dtRjdwQ1RuMV9WSkpQbGlNbEJ4MDFZVjdaTXl4OXNLQUNqdXBtbVU3eUF5QWdFcVJkQlpMdGEzWkRQOUFsdy1aY3Y0NGk2Sjc1M1h3Rmo3UWk3UE5UdEN4U0RjTmpmb0RlRlE?oc=5",
+     "data": "2026-12-02",
+     "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Trabalhadores de Três Lagoas (MS) podem disputar cerca de 200 vagas na obra do porto fluvial que a Bracell lança em 1º de dezembro no Rio Paraná: o terminal de mais de R$ 100 milhões vai levar eucalipto de barcaça até Lençóis Paulista (SP) - CPG Click Petróleo e Gás",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNlJCdklPTkV1OWl6d2VKQXBBc2lGQUwwbFFZT3B1bzRvSU01dms5Wk5KdDBjS213bHlZYTREWEthUVVXc3hhcDFxY2hqRF9GZlV1REttQmlDRGlOOXNQMXhkeVM3Q043c3lrQUMtU0wtckVsTDByTHhQYTltWEVCWVgydVRUbzVjRUFCOXR6NkJzZXdSWmhNeW5DZGV0TDg?oc=5",
+     "data": "2026-11-21",
+     "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Bracell avança em projeto hidroviário com investimento de R$ 700 milhões - Hojemais.com.br",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYVhleVdwR2tISG12TkFDY3B0TUFkY3VYeXN3b0FtVFBTdlN6NFVHNjJxSDhlbEVzLXF5ZTdCVVF6ZWd1OGktX3FsYlE0cnUzMnBZZ1VFdWNTSVRocjAydHVLODlvbUttMWhLVW5RS3pJd0pBZk1Kd3BjNjdvVHA1UmpPd09OalFPRkdwQWVMNEszS0VxQ0FHNGFtcGNUQWdHbmZicTZwQVpqMTV1NnVfSU8zUlhwaE9WN0VBbmx2QS03WlhFLXdr?oc=5",
+     "data": "2026-12-01",
+     "pontos": 2
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Bracell lança pedra fundamental de porto fluvial com investimento superior a R$ 100 milhões em Três Lagoas - Rádio Caçula",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdGhxMUNLN1Y0elNNODZpUG5mY1UxUHh6WHdJWEotdG1TOUdwd2lKVmJTdFNQRUhnd2NfenYxN3ZiUlhwaEVWaS1hUUlpTURlNkl5YXhfanZYQ05hc1RVYzhiUlBsQWhWREI4RG1GVU1VNnZlZTVsN3hHY1FqSUl2UmVON2plNmJTSGx2THN1RUxpa2l4SkpGcEdWYmRXM0ZIX2c4UkhuaXdXQW14QmZIaUROd0tkVHhyTVBrTzNkbXlKNHZNWFFSMnBYQlIyNWFhVE53?oc=5",
+     "data": "2026-12-01",
+     "pontos": 2
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Bracell confirma investimento de R$ 1,5 bilhão em São Paulo, com foco em projeto hidroviário - Portal Celulose",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdzVrcHl3dk1Cd3FUeEM5bUpCR19TcWRCOXZlV19RVHBQam1ucHdCU2FBMDRUQkdvNExQUE1LWHZVTjRMSEhGbDJ1UEp6XzFMdlBxclVlZ1N5VmtIQlFjNE5pbHZQVTY3c2hkQXRoaG9zWEtVcU1iOGpleHZyR05ZRkUtek15aGZyc0tsSmEzRFdGSDFoQjdzSDBhb2J1TWlISmdXWFJnbzZzZF93M0F0X25yNFdiOG85Y1Zubg?oc=5",
+     "data": "2026-11-25",
+     "pontos": 2
     },
     {
      "fonte": "Alerta Google",
-     "texto": "CRB mira contratação de meia do Atlético para reforçar o elenco; saiba detalhes - TNH1",
-     "link": "https://www.tnh1.com.br/amp/nid/crb-mira-contratacao-de-meia-do-atletico-para-reforcar-o-elenco-saiba-detalhes/",
-     "data": "2026-12-05",
-     "pontos": 3
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Braskem recebe sete reconhecimentos em três premiações de embalagens - Expansão",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSzVTUkhtcEFSeDRXSUtodVZvUjh5a3N2YnlPRThKb3dSYzUyM0hzdW0tQ2FiRHlzazFoZmdkaHZfQUM4MmlMdVQtTjl5VXUzUnVWWUtER3JQa1hDVFJ5eHQ5SjhoUVVIMHUyZUVIRmZ3a1J2bkJrS2d4STFucm1mYVA2RXJPdE5hQ2pUOFYxeHRkM3M?oc=5",
-     "data": "2026-12-04",
-     "pontos": 3
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Braskem abre vaga exclusiva para mulheres no Polo Industrial de Camaçari; veja requisitos e benefícios - Empregos na Bahia",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KVkMwMUJ3c2QtUU5zdThJbzE3aFZ2ZFNYb3FFYTk3bVFNODVnb2pOektvdGJmZlc2c3hGWEU2OVNmZEpocGowaFlXWmJHMHo0aW1tNklpZ21BQXZwVnl4amFLWV9xZmZwRDdwZDhjUQ?oc=5",
-     "data": "2026-11-26",
-     "pontos": 3
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Braskem apresenta desafios da IA no Congresso Brasileiro de Química, em Nova Petrópolis - Expansão",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZFNuTURKSHJ1V2h3RmR3LUNvNEhpbEFxeHFPc1loMUFDbm1iUDUtbUpEUnpiOTI1MF9hbVY3UlNRTnVzZTczTFRTZnJsYlJGdjdROG0zN3B6YURJaHl0OTZPRGV5dDB5LWYyNWtqbVRvc1FuR1BYd2JRMmU1ZWhFY0djZWRyQ1ZFUGpnV3NBQnVjVDhLWGpwR0E1bUt1WnRNOUJyWVlMSFlYdnM?oc=5",
-     "data": "2026-11-09",
-     "pontos": 3
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "A armadilha financeira da Braskem na reestruturação de sua dívida no México - VEJA",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc3N5NFdTWjRiQmNQTWhoS0JPOEFEN1Brd2dLdENRSHhXdGhKTHJTVVRFdU1XN1lqNGEyZWFLa29JMGJWdXA2TlBQOFJQQ2ltLWxkZV9Manl5QTJxMTc4WXZUcXBMcnhhd0pSd05pWXlrZ0d5Y3IxN0IxSFdndGZBRnNIV0dxMUJMSzFZYXUwLWozRkZyemg1eGxaSWJwdkFHZnl5dVVCMGZTVjRNclBFMA?oc=5",
-     "data": "2026-11-27",
-     "pontos": 2
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "A Braskem anunciou uma capitalização de US$ 4,9 bilhões como parte do acordo com os credores para reestruturar a dívida, mas o tamanho da diluição para os acionistas minoritários ainda vai depender do preço de conversão da dívida em equity. Nas cont - Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40LVNaUEdlTWJfc2FKZ1kzbjBOc294X1RtdFJ6S2MzalNtTWZ6Q1I1am95NE14LTIxbGh1QlYzQTIyemYxbjZiUlBvMUk5UVBaN0E?oc=5",
-     "data": "2026-11-25",
-     "pontos": 2
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Braskem avança em reestruturação de dívida, mas acordo ainda não é vinculante - InfoMoney",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRWV2b0lWMGFBMFZGZ3NLRGpBcXZaV2pfNGhkcEU5aWV5VVQ4UW9iaVIzcGNlZGVud2UyOU5OMFRBbFJIV0dCbm5uOUhQWDZ4aDhpdFlHWlVqSEZwWmU4YjM3WnQ0VXFramZOM1B2UnJRQzNZZDlXZGl6REhuMjVoWnlIMEd2TFVFTmdpcElxT1h1UVdybGZfYk9jb2RyTmlyaWpOSjFyVDVBOFpKblVneTcyd3hJZ9IBuwFBVV95cUxPS3FZSVRTZHZyZHF4djhkNjZJZWhHeWNXRE9FaWJBNUJpcmprSnlGYUx3YUJab3NFRE1jbHRSVFlhN0RFckl4TjZ0MWtpUTJwRE00N3RlOGdFQ01ZUmdHYVFRZUFkNzI4RmE3SkQ5QVZsSTdjS2JqS01HekhaM3lnNDNMcEV1N3BwQjIyc0FSOUZjN2ptdDJrMFc0aWpCQS00T0ZmLVhpeDR6YU1JdlJfaW9GUmdmWlM5LUNR?oc=5",
-     "data": "2026-11-25",
-     "pontos": 2
+     "texto": "Suzano conclui aquisição de 10% em projeto portuário no ES - Portal Celulose",
+     "link": "https://portalcelulose.com.br/suzano-conclui-aquisicao-de-10-em-projeto-portuario-no-es/",
+     "data": "2026-12-07",
+     "pontos": 1
     }
    ]
   },
@@ -1068,16 +1121,16 @@
     },
     {
      "fonte": "Notícias",
-     "texto": "Menos investimento no orçamento de Lisboa para 2027 motiva críticas da oposição camarária - Distrito Online",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcURQX1h1amxKb2dGV0Z0Y2VlQk9FUE1PNXdPYl9UOXczbkY2RlJsUEh1X29ZemVDbDBfX0NZQUs0THRWY0VuWkJkQ0d5MnZZcWNwcUtXVG00Yk84V0JSemQ2Y3NHcEdlUDVYbFZQSk5kUnVDX2EycHVMWjBfRkNnUDZRQV9MM0VnS1poUGd0OTktTFp3cnR0SEw0Ym5DdWVfeFNBVVBhUjNNTHFZZzFpaUJtZmdJdDlEX3dodzV5dHBJUWM?oc=5",
-     "data": "2026-11-29",
+     "texto": "André Salcedo renuncia ao comando dos trilhos da Motiva (antiga CCR), que unifica liderança com rodovias e prevê mais R$ 12 bilhões em investimentos em metrôs e trens - Diário do Transporte",
+     "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQeW9SZHdWUDVOcU1vNkJNdEQtdmROaU9OV3BtSDBDQk83RWxGN2xPaGxjb0FJd2Z1bHhyZFA4TllMUllseHBwX1VhWVF2N3ZhdE5ZSFZRbk1KZkJjTGFpSVZTcFN3dEt5ZDUtZjBhRldZZG5xVUZwRkRyVnpwaG1ELVpBN0o0ZkxBT2QtNEJvS1I4dzB0U1dORDhuXzVjeHVmVzd2emhuMjd4NXlYc3p2RlNtNXJ1cWNIZ1IzSG5jMWVuT3RsN2lBQ1A5TEtCbWNPcnZNcjVOcWZjU2xtWHlERVRneXU0RThTRDVORXFrSjlRMmVQeEdZR3E3M3hpU3gzeHhWczZ3dm5GUnptLXViSTRVeEtZbUgtYUxhMGNHMlJmdUJNZm5tZE9iX3RaNmxFbHfSAbcCQVVfeXFMTXR5S05LX0NaUV9Qb1g5bmtQcExaYXBsUGdSTTZUQjZpY0piNEd4Y0xSOFMtdkFoRE1Jd3lpUE0tdFpzd3N4RHhZbUZmR1k5QlBrd1NTSXRCWlR0bkhISWd4c1VOaEhicGZHRTczdlVsb1hQVF9LN04wamRxTG5yaVBOaE5Ydlc4NU9CcWVpRG9XeEV6djJBTklQaVpBdUlMZEl5WlZaZFVJVW8yQ2J1eFRKQnZyQlFOUUU2Vmd4Wk9HeEZmZVFySjhQa1VkbkVDd3FONFZlMXpwenN4cEtTQmpXM29DX0ItNmMtTHlZT3FSYWYzeG1QUWZiTkExelg3WW12czZTcVNmYTZsM0Ywd0NUTllZM1pDWjFEYXp0X3llZ1VaeU9nQi1jamJ5ZEtZd013cm9tVUk?oc=5",
+     "data": "2026-11-25",
      "pontos": 2
     },
     {
      "fonte": "Notícias",
-     "texto": "André Salcedo renuncia ao comando dos trilhos da Motiva (antiga CCR), que unifica liderança com rodovias e prevê mais R$ 12 bilhões em investimentos em metrôs e trens - Diário do Transporte",
-     "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQeW9SZHdWUDVOcU1vNkJNdEQtdmROaU9OV3BtSDBDQk83RWxGN2xPaGxjb0FJd2Z1bHhyZFA4TllMUllseHBwX1VhWVF2N3ZhdE5ZSFZRbk1KZkJjTGFpSVZTcFN3dEt5ZDUtZjBhRldZZG5xVUZwRkRyVnpwaG1ELVpBN0o0ZkxBT2QtNEJvS1I4dzB0U1dORDhuXzVjeHVmVzd2emhuMjd4NXlYc3p2RlNtNXJ1cWNIZ1IzSG5jMWVuT3RsN2lBQ1A5TEtCbWNPcnZNcjVOcWZjU2xtWHlERVRneXU0RThTRDVORXFrSjlRMmVQeEdZR3E3M3hpU3gzeHhWczZ3dm5GUnptLXViSTRVeEtZbUgtYUxhMGNHMlJmdUJNZm5tZE9iX3RaNmxFbHfSAbcCQVVfeXFMTXR5S05LX0NaUV9Qb1g5bmtQcExaYXBsUGdSTTZUQjZpY0piNEd4Y0xSOFMtdkFoRE1Jd3lpUE0tdFpzd3N4RHhZbUZmR1k5QlBrd1NTSXRCWlR0bkhISWd4c1VOaEhicGZHRTczdlVsb1hQVF9LN04wamRxTG5yaVBOaE5Ydlc4NU9CcWVpRG9XeEV6djJBTklQaVpBdUlMZEl5WlZaZFVJVW8yQ2J1eFRKQnZyQlFOUUU2Vmd4Wk9HeEZmZVFySjhQa1VkbkVDd3FONFZlMXpwenN4cEtTQmpXM29DX0ItNmMtTHlZT3FSYWYzeG1QUWZiTkExelg3WW12czZTcVNmYTZsM0Ywd0NUTllZM1pDWjFEYXp0X3llZ1VaeU9nQi1jamJ5ZEtZd013cm9tVUk?oc=5",
-     "data": "2026-11-25",
+     "texto": "Jornada 5x2 motiva estado de greve na Prometeon | Diário do Grande ABC - Notícias e informações - Diário do Grande ABC",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZWJLMFcxODg5dnZ2c2Y2STNfdklhTmFxWllqMXV6R2I3QzR0d0U0QmxfUndWaGRqNW9Nd2N2eWZfVndPcndOZHhpN3p5WUU5Um5SSWt6a0t5YnpGMTQwWnJnN3lpNDNaVGR0clR3QUNpcHltUXlJdDBUa19laktmU253a0g2ZW03MDV6ZmlxQ1UyZw?oc=5",
+     "data": "2026-11-18",
      "pontos": 2
     }
    ]
@@ -1100,10 +1153,17 @@
     },
     {
      "fonte": "Alerta Google",
-     "texto": "MBRF abre vagas para Operador(a) e Líder de Logística I; confira os requisitos e como se candidatar",
-     "link": "https://empregosnabahia.com.br/vagas-mbrf-operador-lider-logistica-bahia/",
+     "texto": "HOME OFFICE! Libbs abre vaga para Atendente SAC com contratação efetiva",
+     "link": "https://empregosnabahia.com.br/vaga-atendente-sac-home-office-libbs/",
      "data": "2026-12-06",
      "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "MBRF abre as portas à imprensa de Toledo e apresenta estrutura industrial e investimentos no município - Toledo News",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOWdjTFlXWE43M0xicExQVzRUVUVvbzktQTRzd1U3bE5pT3B0eWgtWHp1NGJ0b2VOZnp6bkRNV1R1WFkyYUVuSGhabXkxc1BBMDN2T28za25oTkN1R3g3bXQtbDk2MHRCT09peWlWYWZEdXFZNUhzTzQ2SEhjQmVGdlNRa2otVDV2cUg5V3AwV1NCazVzOGVYNm5tYkVtbno0VlNlRnFjakhycllnNzFIck52THd4dTBOaHoxYXhWZ0tadW9pdVBkY1oyZ0JxVkFadkdTWjhjVQ?oc=5",
+     "data": "2026-12-05",
+     "pontos": 2
     },
     {
      "fonte": "Notícias",
@@ -1139,13 +1199,140 @@
      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1591089&numSequencia=1115795&numVersao=1",
      "data": "2026-11-18",
      "pontos": 2
+    }
+   ]
+  },
+  {
+   "empresa": "Braskem",
+   "segmento": "Petroquímica",
+   "cidade": "São Paulo",
+   "estado": "SP",
+   "funcionarios": "10670",
+   "busca": "Braskem",
+   "score": 21,
+   "sinais": [
+    {
+     "fonte": "Notícias",
+     "texto": "Investidores da Braskem mantêm conversas para evitar reestruturação judicial Por Reuters - Investing.com Brasil - Finanças, Câmbio e Investimentos",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaEhTMm43dTFMRHI0Mzh0RkdVcUZhdmJuVDRGTEtvdFlramJmUW82TTZXNjZvc1J5Y1F3dXNGWnBDV1pPZzZkQXh6UTRmNmswX1lZZlp4bHJkMlFnUnlVWkpMdDh0OTlfR0J5VmwyTEw3RzhvUWx3RVRDcG01Qjh6eVhBS3kzU0F5OVNVWGc3dS04czAyMDIzVi1fZUtlMW5IZWFkZXJPT0FiVkFWMk51aFphU1RKMWNuTzZSNU9tN0hHanZUbWVsQ0h3TUM?oc=5",
+     "data": "2026-11-19",
+     "pontos": 4
     },
     {
      "fonte": "Notícias",
-     "texto": "Lucro da MBRF (MBRF3) sobe 123,5% no 3T26, a R$ 210 milhões, com ajuda de crédito fiscal - melhorinvestimento.net",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBabDNJb2RqOHM3NDFnc1NNRVUyekpyNHF0S0UxQ1cxVV8xLXBpMDZ2UUJnTUtmWjVmYVNpZ2Z6NFEtYUV6RVE1YWNla1c4bU0xTlZyb0tkMG5zckpQRWVQdURyNGZ3WWE4X3FrNHhhb0tYUQ?oc=5",
-     "data": "2026-11-14",
+     "texto": "Braskem recebe sete reconhecimentos em três premiações de embalagens - Expansão",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSzVTUkhtcEFSeDRXSUtodVZvUjh5a3N2YnlPRThKb3dSYzUyM0hzdW0tQ2FiRHlzazFoZmdkaHZfQUM4MmlMdVQtTjl5VXUzUnVWWUtER3JQa1hDVFJ5eHQ5SjhoUVVIMHUyZUVIRmZ3a1J2bkJrS2d4STFucm1mYVA2RXJPdE5hQ2pUOFYxeHRkM3M?oc=5",
+     "data": "2026-12-04",
+     "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Braskem abre vaga exclusiva para mulheres no Polo Industrial de Camaçari; veja requisitos e benefícios - Empregos na Bahia",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KVkMwMUJ3c2QtUU5zdThJbzE3aFZ2ZFNYb3FFYTk3bVFNODVnb2pOektvdGJmZlc2c3hGWEU2OVNmZEpocGowaFlXWmJHMHo0aW1tNklpZ21BQXZwVnl4amFLWV9xZmZwRDdwZDhjUQ?oc=5",
+     "data": "2026-11-26",
+     "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Braskem apresenta desafios da IA no Congresso Brasileiro de Química, em Nova Petrópolis - Expansão",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZFNuTURKSHJ1V2h3RmR3LUNvNEhpbEFxeHFPc1loMUFDbm1iUDUtbUpEUnpiOTI1MF9hbVY3UlNRTnVzZTczTFRTZnJsYlJGdjdROG0zN3B6YURJaHl0OTZPRGV5dDB5LWYyNWtqbVRvc1FuR1BYd2JRMmU1ZWhFY0djZWRyQ1ZFUGpnV3NBQnVjVDhLWGpwR0E1bUt1WnRNOUJyWVlMSFlYdnM?oc=5",
+     "data": "2026-11-09",
+     "pontos": 3
+    },
+    {
+     "fonte": "Alerta Google",
+     "texto": "Braskem e credores negociam em Nova York detalhes de plano para reestruturar dívida",
+     "link": "https://investnews.com.br/negocios/braskem-e-credores-negociam-em-nova-york-detalhes-de-plano-para-reestruturar-divida/",
+     "data": "2026-12-07",
      "pontos": 2
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "A armadilha financeira da Braskem na reestruturação de sua dívida no México - VEJA",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc3N5NFdTWjRiQmNQTWhoS0JPOEFEN1Brd2dLdENRSHhXdGhKTHJTVVRFdU1XN1lqNGEyZWFLa29JMGJWdXA2TlBQOFJQQ2ltLWxkZV9Manl5QTJxMTc4WXZUcXBMcnhhd0pSd05pWXlrZ0d5Y3IxN0IxSFdndGZBRnNIV0dxMUJMSzFZYXUwLWozRkZyemg1eGxaSWJwdkFHZnl5dVVCMGZTVjRNclBFMA?oc=5",
+     "data": "2026-11-27",
+     "pontos": 2
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "A Braskem anunciou uma capitalização de US$ 4,9 bilhões como parte do acordo com os credores para reestruturar a dívida, mas o tamanho da diluição para os acionistas minoritários ainda vai depender do preço de conversão da dívida em equity. Nas cont - Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40LVNaUEdlTWJfc2FKZ1kzbjBOc294X1RtdFJ6S2MzalNtTWZ6Q1I1am95NE14LTIxbGh1QlYzQTIyemYxbjZiUlBvMUk5UVBaN0E?oc=5",
+     "data": "2026-11-25",
+     "pontos": 2
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Braskem (BRKM5) vê ações desabarem após acordo bilionário com credores - Suno - Investimentos Inteligentes",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DQ0VTVmN2TDZiYVJVWTRnZlI0WFNmZjdCXzlNM2txdnZYdjlpNG03MnF1QVU2QTlKT1lIWlVJS01MVUhmLTVBaWtmSmdaVFhvaS1qWWNpZlUyUFRGLS1fUUloQWRGUzRDOGZFN044Yk1xX3BadVdmQ0NVUlU2cTjSAYQBQVVfeXFMTnNfck5kMDBORXlmQzJORWFJbC1mdlBMUEplRTNXbzZGSnVtVk1tR1hkc1BtR3k1cHFndFBTSDJkREhzelJ2b2s3X2VvRkRkcjBNcWs1T0tSdTM2ZzRJelBYSG1VNXhvVVc4RDVjLWZVSE8xSGdOYkxpOUxHSlVMVzJVaUZZ?oc=5",
+     "data": "2026-11-25",
+     "pontos": 2
+    }
+   ]
+  },
+  {
+   "empresa": "O Boticário",
+   "segmento": "Cosméticos",
+   "cidade": "São José dos Pinhais",
+   "estado": "PR",
+   "funcionarios": "21754",
+   "busca": "O Boticário",
+   "score": 20,
+   "sinais": [
+    {
+     "fonte": "Notícias",
+     "texto": "O Boticário mira alta de 30% nas vendas de Natal com expansão do portfólio e uso de IA - Times Brasil | CNBC",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUjhaQ2p2SElRRmQwbG1pX05oS21iUWR1eFh3ZUxEZ3F3Y3lmVThYbjlRN2E4amlJanRjaG1BWnhjNm1tcGE2Y19kWjhBRGpWRU4wLUpkaVhpN005LW41UEE3NjlXUHcxWEh5ZXVvUnJOZ1I1ZEw2Ym1KUkhjNFR5OXRXYmNGN0ZhQ2d0NVR6YWdvTkhYeXVlRFNUNTljZWRkN1c0dEd2N0VXanhySXJQQWk2Rm5UcDJydFY5U3laOU1paXBCTVY3eVk2MUJjUQ?oc=5",
+     "data": "2026-12-02",
+     "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Grupo Boticário abre vagas de trainee com salário de R$ 10 mil para profissionais formados até 2024 - Exame",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOY3hEbnVYLTZRemM4cjMzRmN5TkstU1VTT1A1eG80aThQaE5mbWRvcDRkVDRRY18yai1tNkVwdTBZSDBrQldKZDRnT1dmSHBUeDNJM0hpMHNlYU1GNWxkbEl0VXkwejBGSjNVNXN1YUwzZV9vNGs3Ylh6SXFjSlpvOHRPWHI2RDMwYkRUcmdqay1fSGYyNGY1SFQ4SW5BaDF2SUYzMFExLVZHZXNqeGFuSDAwT1EzQWdpZVNHbFdiLWV2RXZ6?oc=5",
+     "data": "2026-11-26",
+     "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Grupo Boticário suspende projeto de nova fábrica de R$ 1,8 bilhão em Pouso Alegre, no Sul de Minas - Rádio Itatiaia",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVUpjY1B1RldNVHpNS19CNHZMV24xVjlwS3FBZ3R1UGFWSkl5YXZ2UFhyMDc2OE1GYlpxTFplWkVwWktqb3Q1Tjg0RVJReHg5eHdZYmJvYkFIZ1JXdnZ3dWFTQjRFakx4a0dLalhLWTY5Vm1BakRveXVIUnNGc1I4ZEh1eUVwUTJnaVU0SkJfVEVHNWlKdllvcEU1QlpWdlZaUVNzd2NicVBWWW9pZTdyT1FVOGJTSlQ1ZkNzaEFjbWZkRHVHMlIxamtZUHU3LV91c19Tbm9XbmhQUQ?oc=5",
+     "data": "2026-11-19",
+     "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Grupo Boticário suspende por tempo indeterminado a fábrica de R$ 1,8 bilhão em Pouso Alegre, no Sul de Minas, que prometia 800 empregos e 50% mais capacidade, depois de comprar o terreno e fazer a terraplenagem - Correio de Minas",
+     "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOYlpVOEM2QnpkdXozX0UyaTgyc2pjUGZyYjlMZm5EV3dYblRvR2pmSXkySGYyQ19ocFRjM3ZpQkNtR051RmpvYWh4V1R1Sk9pZWJoc2JkN2t3VzdiWmFaVEtnM29LWjl0cURRNnI5WGZLTWpqSlFYSF9EN01hTk9lZ0xycTZ2aWdUazY5NkhaUk5NYzlEWnAxR1VpV1VTaHZVdW5MdVVmeDhobGdrLXFyc0tOR0t4ZXczN2RJSDJiZ05Ea1NBR0lSQm4wc245TElEeGdrMmFvSHR1dG9NemZIWXFBLXpxVGRlbktfU042QXd0QmRwMFFQM211Sm9oajRGTXdYMDZ3WllzUkN2VXFRdVNRNlJDQU1ub1pjRWNNS2ZBM25ITllxaDlqNzJyS3V1NDk3S2RCOUJxQzNSM1ZydFVITkQ0S3QyT1NvVEx0S1QwSWxnYmhTeA?oc=5",
+     "data": "2026-11-19",
+     "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Grupo Boticário interrompe obras de nova fábrica no Sul de Minas - RÁDIO ALVORADA",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVXNZaVh0LXdmU0JVSkpfTEM2d0VlLVNrVWRGTkUwSGlBQUMwZTg1WGIwWWJvUFJ3Z0ZGOTJfZlU3ay1RTzJocTRxLWNzSzhwMXZiY21Cek1kVnl5MGNRM25tMWxYcUVuLWlyOURFQU1YY184NlVzOXhGSUhQLS1ESVAwRENmSzAxTWFyUzMxTDZaSlplUnB3clJpQUZZZmJyUk8tZUduT3RWUThnMjZKTEVZbGlKdUhQN1lieg?oc=5",
+     "data": "2026-11-17",
+     "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Grupo Boticário suspende investimento de R$ 1,8 bilhão em Minas Gerais - Diário do Comércio",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUXNTZGVFbElIZVQ3ZUJuejkyME5wNmtyTXE5UHp2YjJ6QmFmbGtrTDYxbE9HekVsbFlqN1gwVGRUVTJ5MmZsRkNXcm5laUUyY2tnVGk1ZjdlaXRYZXBLdGhLcFVGWFhtTnNoRm10S3NsZ2tYU2VRZmgtTHMzWFhsaTNyMWFFaGVCYTNGQjFIb0hNbFlWZWUwVGhjdkhHdHFfS0E?oc=5",
+     "data": "2026-11-17",
+     "pontos": 2
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Grupo Boticário confirma suspensão de investimento bilionário em Pouso Alegre - Rede Moinho 24",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPODdGQU8ySzFQVUpmazl5dHN1TzBZaFU5TnpQX0J2RzNJUld3Wk4weUFuQTNpQXZTWEZxSzhMb1FmRnNwR2JnaE9EQnA2ejBpUnhLdDlYMW4xM2dyS3V0dTlqal9Bd2NBX21IU045VUxxM0R5RHlfMVFVYUY5SXVadXVIaHZGZ0ZqRDNicUlEOUp6QW1qc3RGVTMwMHdwMlFwTnfSAacBQVVfeXFMTjQ1SDczSFlQa2ZvRlEtbm9DOEdpaUstNk8zdjMzQ2FBbi1MNzlGNjZ5cHdQQ1VycEozcjJNRDI3RzdHSWViOXFtcFd0YXE1Rnl4ZzUwSXlLTmtpcXBxRUZ2QWg2T01xZkZfQTEyXzFvNmhmZk8yR3c0ei1DUi1Ea0N4MXg1VjdHUnlRUmNfNDh6bElSTzhNLXZkb1RkNUtZLTlKZkpoSG8?oc=5",
+     "data": "2026-11-16",
+     "pontos": 2
+    },
+    {
+     "fonte": "Alerta Google",
+     "texto": "Cidade do Litoral do Paraná abre concurso com salário de até R$ 10 mil",
+     "link": "https://www.bemparana.com.br/noticias/parana/concurso-publico-paranagua-litoal-parana/",
+     "data": "2026-12-06",
+     "pontos": 1
     }
    ]
   },
@@ -1203,77 +1390,6 @@
    ]
   },
   {
-   "empresa": "Solar Coca-Cola",
-   "segmento": "Bebidas",
-   "cidade": "Fortaleza",
-   "estado": "CE",
-   "funcionarios": "21272",
-   "busca": "Solar Coca-Cola",
-   "score": 15,
-   "sinais": [
-    {
-     "fonte": "Notícias",
-     "texto": "Solar Coca-Cola abre 31 vagas de emprego na Bahia; oportunidades estão distribuídas em 13 cidades - Empregos na Bahia",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEODJUNFFtY1VqM2dweTlUb1N5d2pxNGFMeXVOTWJEMGg0LUtpeGdrLUZQLTA2VDc5TDZ1Ukxpb0N2a2lEdnlGYUtQMGwwblZpajlMVkN4VHhacl9RSEZISEljdXNvWEU5WDhBZFF3?oc=5",
-     "data": "2026-12-03",
-     "pontos": 6
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Solar Coca-Cola abre vagas de emprego em Belém e Região Metropolitana - DOL",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWlZoWi04dFE1akdJYWZPMDVOY09pVkVnTFB1T3dFUURsWWwwVjRyTkxDZmRNS3o1UTNFcE1fUl9WM2NKSkp6Wjc4em03ZGVhajhnOXRnb1drRHpiYXNxT29VSUJFZHA0cjkzUnhXZFVmTjhYZmRuU3NnTmVBYWpSSS1pU2JIY2NaQ0ZWV0U5Z21PM3FsU2JVZGl3Vk4xRlU4aDRITGZLa2dSNXhRdXZwMFRMQnZ4YjJjczFhTGJ30gHGAUFVX3lxTE9QUGVUUHNlY2t6bUhVMGZvWTJySzB5dnp4dEJwMkx5VFctcjhPejdWajhWX3RYRGpqLUZXM19aaC01ZVNSdExIRDlxVnFtdW96TlcwcGR1VDlLS29jTjRval9IM3FNZUNZOVBEM2pFR3RodWN0SjhuWnJGT1NZMlVQRmRiRUhiYVZUZjhyRDlua1oyNWtXQnMzdW1sUnQtYlJYNmw0TnNyaERVQnZ1UXkyR2tMNnFfWmluNTkxM2t4ZFU0alNRUQ?oc=5",
-     "data": "2026-12-02",
-     "pontos": 3
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "SOLAR COCA-COLA ABRE VAGAS DE EMPREGO EM FÁBRICA DE SIMÕES FILHO; VEJA CARGOS E COMO SE INSCREVER - Bahia Econômica",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcmtDUW8xb0VLSUJteXhXY0JJbXFWZGpBTEFDUUdLajllV2xwNGhxYVk2dU1tMHdOUWtibUFLREwtRDBIRnRUV29vTlhJZnlDSFQ0UmVIRUF3RmhFSV9zSjBRV0dPSll3YkJiVkVldVM0UFFGVVpsZDZKczFXY2hEWG53X3hWRHhaQm4wM2lTcjFrWkJNckdueU5Dc1ZGZ3hieXgyVUZjVklFOWVzRGJIUnVqTWtLNVYxYlRua2M0TjdJLUR6Y3h0NlJwdkZvWi1GV05pTzhmZzUyajRjMkhHZFhQWG41cW40YVE?oc=5",
-     "data": "2026-11-18",
-     "pontos": 3
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Amazonas tem 1.095 vagas de emprego no IBGE, Sine, Eneva e Solar Coca-Cola - ncnews.com.br",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYTR6LXltQjUzSXEyeXk2dzBiR0Z4c0pDLUtFUlpvdFp5X0M4X0k3ZWw3QXRMQ0ZCeHd5WjA1V0ZpWHQ0Z3gxWXdiLWZXeW85Zy1hVGJNWjctYVFxWDBMbHNkcWl5ZVMwbXIzYTJxNVQtZDNLbzNKdzRxN1ZVX1R2SUhNa3RSdUJhOE1XUnhZb1Vxb00?oc=5",
-     "data": "2026-11-13",
-     "pontos": 3
-    }
-   ]
-  },
-  {
-   "empresa": "Seara",
-   "segmento": "Alimentos (carnes)",
-   "cidade": "São Paulo",
-   "estado": "SP",
-   "funcionarios": "23143",
-   "busca": "Seara",
-   "score": 13,
-   "sinais": [
-    {
-     "fonte": "Notícias",
-     "texto": "JBS/Seara está com vagas abertas para contratação imediata em Itaiópolis; confira os cargos - Riomafra Mix",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVVNQZmt4OG8xWWd0Mzk3RXphU1U5T1Y5UzloU0NFNjBPQm03UzVpTUtLbzVSNlpUTzNlRG1paUMxdzRQUG5JS2x5bE1Ud0ZuTXZ0RWhQRWFaWS1pOWowdFZMZUlucWZDeGdDOU1xc3R3eUtiWklhUWpkQVBzOWZqZTZBai1uUmFDUHBmeTNuaVdmX1QyYU1mSmNYUVJXMG1HZlpJMEg1WTRZRGg3aVN3d3V0bWQwbGFmcXVOQUN4MXVkMUxLUUpoR2o0Qm9EZTBJ?oc=5",
-     "data": "2026-12-01",
-     "pontos": 6
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "JBS anuncia centenas de vagas de emprego em fábricas da Seara em Santa Catarina, com contratação imediata, oportunidades sem experiência e benefícios como plano de saúde e participação nos resultados - CPG Click Petróleo e Gás",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQ3lxYjI0Tmp4ZFhsNlEyZWhxMFVwSGY3eGZqZVAyNEIyb2ZmaFZfQjJCN1A3dnpVY1RJVjJrVWVoOEFTNjRkem8wcngwemhGRzdPbkQ2SjRmekc3dFhNNHBvT2pyMGc1OXAwNFF5UzNhTDBVQkxGU3F6MG9uV1VfNVh0ZWdDOWJoemlDelV0cDU4M0Q5RjRLUml4X1RzRkdrSmRpQmt6LVZnZTRTcUV1NWpIUDRvTmZYbFkwQV94NXlvcTBsalBtMlMxYkJybUx3N094NVFDV0VjdndlcmxqNlZMY2x6LWdJMnlpOEVZbzRXYURhM0xVU3R3?oc=5",
-     "data": "2026-11-13",
-     "pontos": 6
-    },
-    {
-     "fonte": "Alerta Google",
-     "texto": "Cooperativa sorteia carro zero quilômetro na véspera do Natal - BelosF7",
-     "link": "https://belosf7.com.br/cooperativa-sorteia-carro-zero-quilometro-na-vespera-do-natal/",
-     "data": "2026-12-06",
-     "pontos": 1
-    }
-   ]
-  },
-  {
    "empresa": "Usiminas",
    "segmento": "Siderurgia",
    "cidade": "Belo Horizonte",
@@ -1320,52 +1436,13 @@
    ]
   },
   {
-   "empresa": "Eurofarma",
-   "segmento": "Farmacêutico",
-   "cidade": "Itapevi",
-   "estado": "SP",
-   "funcionarios": "9887",
-   "busca": "Eurofarma",
-   "score": 12,
-   "sinais": [
-    {
-     "fonte": "Notícias",
-     "texto": "Eurofarma faz seleção para vagas de emprego em Itapevi - Visão Oeste",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQlYxa0hjWnlscGIyd3puYjlVMS1VeWhCc0lhd3Q1MG1ScGExdmg4SUJvZFpyZW5kd3d0WTA4b2t3enVkcFFET1JpS2NnOXcwNHJ2YWFmYXNDR3o1aWNxV2szVEFOelg5VlRVLWk2a3A2ZndLVms4ZzdldEtNTnV1NlZCMnpyQmZO0gGOAUFVX3lxTE5iclcyNGJLUWZLa2NuNzBhby1IQkIwemdycDd1b0N0eHl0NmtPaDcwU3dUNG5LelBPcWNrZk12SzNxWl9NcG9hRlJlVE5mV3l3R2xXdUZOR3dCOVBwMzkyVnM1d2ZaX0R2ZXlRbWxfR3NocmlwOVNsd1dNSW9sQ3QzcVFPNVkybG15OWt5eWc?oc=5",
-     "data": "2026-12-04",
-     "pontos": 3
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Eurofarma abre mais de 140 vagas em fábrica de Montes Claros (MG) - PFARMA.com.br",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWi1yUGx1aVd3MXN2M3lOT2pCTnRBMmZMYWplaHRyRFdpQXVnMnNUZzFIQXhLd0VTakVRYkVUUVFoelpCdDk4R19iRkFiWjViN0dKTVdZVjk2SFlHM0NNWVl5WllCUzNSRUE2cWFCbDVfRUVrODE1SGhnbXAzdGVsdGwyQlF1SGdrQ3c2Z0FFa3VkYmJUNzNSNU5TU1A2ejl1QTRuNThfVXN6cVZVUmtWbW1mTWpIdjRPdGsxSk5IM29rMWtX?oc=5",
-     "data": "2026-11-24",
-     "pontos": 3
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "Eurofarma oferece mais de 140 vagas no complexo industrial de Montes Claros - Diário do Comércio",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WWHRmdVN5NHpBNS16a2JjNGxERy1yT3JacFJ3ckE4TG9WZTRwMDF6dGJHWDBOeHBFdGJmNk1tM1d4REl4dWxaQTgtUnVWbHRyQWJJRGg4SWFBRUxnd1c0Z3I4QVFFZWxjczdfaExETG05UzdkVUl4M29JSnlRSmc?oc=5",
-     "data": "2026-11-23",
-     "pontos": 3
-    },
-    {
-     "fonte": "Notícias",
-     "texto": "BNDES aprova R$ 285 mi para Eurofarma desenvolver medicamentos inovadores para dor - PFARMA.com.br",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONUpwd1NFM2pyVllBQlRpTnZaOTBTMEVPLXFGbVZGV3pEMXNfWDdRbGtReXRKeXJpQ0VrekhyRF9hUlNSQm9FUlQ3WlBJNkFfNnZLeGc3eFVXRHNDejg5LU5ZOXFRcDNTbGxYT0hTY3N6c3dKeWpoTGlWOXdmY01sejJ3R3FIUU54ZEZGTUx5RzNUTk5JcGtHb19CRDlNUjFYQWx5MWFReHpyWU5MSzd0T2trQkZsZHQ4RzdlVHpUbFlIZnJhSE1OTTRid3UydXhOc2pCS1hQc09MWXVXZUxkbmtVVQ?oc=5",
-     "data": "2026-11-10",
-     "pontos": 3
-    }
-   ]
-  },
-  {
    "empresa": "C.Vale - Cooperativa Agroindustrial",
    "segmento": "Agroindústria",
    "cidade": "Palotina",
    "estado": "PR",
    "funcionarios": "6376",
    "busca": "C.Vale",
-   "score": 11,
+   "score": 13,
    "sinais": [
     {
      "fonte": "Notícias",
@@ -1394,6 +1471,20 @@
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNzdmUUhxZ1FBV3l6TXItOFctS0FNbTZ2WWNiX0dodHZkUm4xaG1qVUVEWFVLUlBNTFUwT1ZwZzlVQVdWQ3VvZ3hhekFieTh2SXZwUWpWbnk0el9FN1A1eEpQMmE3R0lRVE5lMG9HLWx6MmF5ZHIxeWhMZTUyOWYxTENZbXExRjV6NFR2UEt5Q1hJLXFIc21JbTlTZjM0QWtidE1HQkNsNnY?oc=5",
      "data": "2026-11-16",
      "pontos": 2
+    },
+    {
+     "fonte": "Alerta Google",
+     "texto": "C.Vale impulsiona crescimento econômico de Palotina no Oeste do Paraná",
+     "link": "https://www.tribunapr.com.br/noticias/economia/c-vale-impulsiona-crescimento-economico-de-palotina-no-oeste-do-parana/",
+     "data": "2026-12-07",
+     "pontos": 1
+    },
+    {
+     "fonte": "Alerta Google",
+     "texto": "Dia de Campo C.Vale 2026 destaca genética de soja e milho para a safra no Paraná",
+     "link": "https://radardigitalbrasilia.com.br/agronegocio/dia-de-campo-c-vale-2026-destaca-genetica-de-soja-e-milho-para-a-safra-no-parana/",
+     "data": "2026-12-07",
+     "pontos": 1
     }
    ]
   },
@@ -1404,13 +1495,13 @@
    "estado": "SP",
    "funcionarios": "49263",
    "busca": "Natura",
-   "score": 9,
+   "score": 7,
    "sinais": [
     {
      "fonte": "Notícias",
-     "texto": "Natura apoia modernização e expansão de agroindústria de óleo de babaçu da COPPALJ - Blogsoestado",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOemo4SU5yMmxLTkdKVDBLbkhNNnJtemt2UmcyeDhNTW5TenJ3cmNXWFJRLTdHSFUxRWY1QzNGT0dVc2NCV0tnRDEtVklJcWVXSklGX29STEZWdktla3N2QWQ4S2pwcFdVXzdibk9ZYXpWQkd1X1NrVVBsWXlQRlN1bzR3bW11TlVJRlZVNEdhSERJRnRnTE1aTmhUemNxYUdsV0pHR0NTRk5FSlp2Sk9pM25reUlnU0ZaTjNKMWdKV3JncU5zU2JwTm9SQ1FlWUNzSXVv?oc=5",
-     "data": "2026-11-30",
+     "texto": "Natura apoia modernização e expansão de agroindústria de óleo de babaçu da COPPALJ em Lago do Junco - Maranhão Hoje",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ0lLb2FnNzVqSldGTW1ub1ZYSDEtNk1WSFNxUDJ6R0ZqR3U3WFFoRDNGX2YwYzFjT1NGd1pRWjZ4Mm9XLU9STzgyLThVMzhST2F0VzR0ZlpDYTN0VVpoS1pzT2U0aEZ2cXlEUVhqZTR5RlczM25oVUpIc242V2lYa19Zd2thMW5NQTFHNEdXc0M1VlBwc1ROelN5YVNlbEhCUEowTDJBQTdTZFRtemszczE2d1hNa3ZKZ1BuVXFqRQ?oc=5",
+     "data": "2026-12-06",
      "pontos": 3
     },
     {
@@ -1426,19 +1517,37 @@
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rZjlOMFdFRk9sbXN2QTJVMXR3MUN5U1hWeTIxTXpmcm9QSXg2QUhPYk85cENKOXRQM1FxUGJOdHV6cUV6X3IwVUFDUnhpVGVONkRRZzBzSHRMSTBlNDlXX1d6OEI4dWJNc3JobC1sMDR2NEYy?oc=5",
      "data": "2026-11-14",
      "pontos": 2
+    }
+   ]
+  },
+  {
+   "empresa": "Votorantim Cimentos",
+   "segmento": "Cimento e materiais de construção",
+   "cidade": "Barueri",
+   "estado": "SP",
+   "funcionarios": "10466",
+   "busca": "Votorantim Cimentos",
+   "score": 7,
+   "sinais": [
+    {
+     "fonte": "Notícias",
+     "texto": "Votorantim Cimentos abre 11 vagas em Itajaí e reserva postos para mulheres e PcD - Economia SC",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVmUyVF9EYUwwaXJTTmNGb0dyUW9vYXZaNlN6aW4xZV84bEI0aTloTnRBalFvOHdQMkpKYW0tZVNUa251Sy1sT01vOTdnMTRTWE8tMlFSX2VZMko1R1lLclM5YTYwOEZhRGpZdlF4TXlQWlNUQjAyMHZyWXQyVUxkdTZRV2xhN21faXkzVTJ3amhxRTM0TTZZQjJORk1NaDdueTJxZEJKcE1fUThZMURuWTJKVnRLdw?oc=5",
+     "data": "2026-11-17",
+     "pontos": 3
+    },
+    {
+     "fonte": "Notícias",
+     "texto": "Votorantim Cimentos reúne 117 anúncios de vagas em fábricas e concreteiras, de ajudante com ensino fundamental a supervisor de manutenção, com prazos vencendo em novembro - CPG Click Petróleo e Gás",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3N09oQ3JxZzRDMHU2cW96ZVJuejhGRFJzTFhQOVYySjZvYkhyWDFJOUZHeEk0X2pHU3pnek1XUjZ5VFAzRy1ueEZuQmVsa1pQVTBvdDlwRzMzTG9kMEhwTHhOaXJVay0zaVdWQWF5TkNBRnczR3hMOF9n?oc=5",
+     "data": "2026-11-10",
+     "pontos": 3
     },
     {
      "fonte": "Alerta Google",
-     "texto": "As 10 notícias mais acessadas na semana - Acontecendo Aqui",
-     "link": "https://acontecendoaqui.com.br/propaganda/as-10-noticias-mais-acessadas-na-semana-29-de-novembro-a-5-de-dezembro/",
-     "data": "2026-12-06",
-     "pontos": 1
-    },
-    {
-     "fonte": "Alerta Google",
-     "texto": "Edição de grãos do Exporta Mais Brasil irá aproximar produtores rurais e cooperativas do ...",
-     "link": "https://www.diplomaciabusiness.com/noticia/edicao-de-graos-do-exporta-mais-brasil-ira-aproximar-produtores-rurais-e-cooperativas-do-mercado-internacional",
-     "data": "2026-12-06",
+     "texto": "Anglo American recebe últimas inscrições para Programa Mina de Talentos - Brasil Mineral",
+     "link": "https://brasilmineral.com.br/noticias/anglo-american-recebe-ultimas-inscricoes-para-programa-mina-de-talentos",
+     "data": "2026-12-07",
      "pontos": 1
     }
    ]
@@ -1476,26 +1585,26 @@
    ]
   },
   {
-   "empresa": "Votorantim Cimentos",
-   "segmento": "Cimento e materiais de construção",
-   "cidade": "Barueri",
-   "estado": "SP",
-   "funcionarios": "10466",
-   "busca": "Votorantim Cimentos",
+   "empresa": "M. Dias Branco",
+   "segmento": "Alimentos (massas e biscoitos)",
+   "cidade": "Eusébio",
+   "estado": "CE",
+   "funcionarios": "15553",
+   "busca": "M. Dias Branco",
    "score": 6,
    "sinais": [
     {
-     "fonte": "Notícias",
-     "texto": "Votorantim Cimentos abre 11 vagas em Itajaí e reserva postos para mulheres e PcD - Economia SC",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVmUyVF9EYUwwaXJTTmNGb0dyUW9vYXZaNlN6aW4xZV84bEI0aTloTnRBalFvOHdQMkpKYW0tZVNUa251Sy1sT01vOTdnMTRTWE8tMlFSX2VZMko1R1lLclM5YTYwOEZhRGpZdlF4TXlQWlNUQjAyMHZyWXQyVUxkdTZRV2xhN21faXkzVTJ3amhxRTM0TTZZQjJORk1NaDdueTJxZEJKcE1fUThZMURuWTJKVnRLdw?oc=5",
-     "data": "2026-11-17",
+     "fonte": "Alerta Google",
+     "texto": "Oracle, Microsoft, Apple e mais: confira vagas de emprego disponíveis em big techs no Brasil",
+     "link": "https://www.estadao.com.br/em-alta/tecmundo/big-techs/oracle-microsoft-apple-e-mais-confira-vagas-de-emprego-disponiveis-em-big-techs-no-brasil/",
+     "data": "2026-12-07",
      "pontos": 3
     },
     {
      "fonte": "Notícias",
-     "texto": "Votorantim Cimentos reúne 117 anúncios de vagas em fábricas e concreteiras, de ajudante com ensino fundamental a supervisor de manutenção, com prazos vencendo em novembro - CPG Click Petróleo e Gás",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3N09oQ3JxZzRDMHU2cW96ZVJuejhGRFJzTFhQOVYySjZvYkhyWDFJOUZHeEk0X2pHU3pnek1XUjZ5VFAzRy1ueEZuQmVsa1pQVTBvdDlwRzMzTG9kMEhwTHhOaXJVay0zaVdWQWF5TkNBRnczR3hMOF9n?oc=5",
-     "data": "2026-11-10",
+     "texto": "M. Dias Branco registra quinto trimestre consecutivo de expansão dos volumes - Blog do Eliomar",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWHVzWDUwYkdNdlh1cXhFOTcxT00xNXhKV24xdklHNHNpZ1RfX19sbXp6SGtBdWJRUmVudV95ZEFtZkNKbHVIbDBRcGZwMHVfT1N3Z3c1ajVtc2NNVlduMlRkUXdwMGh6NFRCd1Bma3VxVHZMOHVmWGRIUGFmUWVsbUxjOGR3cFRJZUk1LU9YclFkRndSUUJkR01aejlmdTVWRWNybg?oc=5",
+     "data": "2026-11-13",
      "pontos": 3
     }
    ]
@@ -1551,38 +1660,20 @@
    ]
   },
   {
-   "empresa": "M. Dias Branco",
-   "segmento": "Alimentos (massas e biscoitos)",
-   "cidade": "Eusébio",
-   "estado": "CE",
-   "funcionarios": "15553",
-   "busca": "M. Dias Branco",
-   "score": 3,
-   "sinais": [
-    {
-     "fonte": "Notícias",
-     "texto": "M. Dias Branco registra quinto trimestre consecutivo de expansão dos volumes - Blog do Eliomar",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWHVzWDUwYkdNdlh1cXhFOTcxT00xNXhKV24xdklHNHNpZ1RfX19sbXp6SGtBdWJRUmVudV95ZEFtZkNKbHVIbDBRcGZwMHVfT1N3Z3c1ajVtc2NNVlduMlRkUXdwMGh6NFRCd1Bma3VxVHZMOHVmWGRIUGFmUWVsbUxjOGR3cFRJZUk1LU9YclFkRndSUUJkR01aejlmdTVWRWNybg?oc=5",
-     "data": "2026-11-13",
-     "pontos": 3
-    }
-   ]
-  },
-  {
-   "empresa": "Copa Energia",
-   "segmento": "Gás (GLP)",
-   "cidade": "São Paulo",
+   "empresa": "EMS",
+   "segmento": "Farmacêutico",
+   "cidade": "Hortolândia",
    "estado": "SP",
-   "funcionarios": "3549",
-   "busca": "Copa Energia",
-   "score": 3,
+   "funcionarios": "14386",
+   "busca": "EMS",
+   "score": 2,
    "sinais": [
     {
      "fonte": "Notícias",
-     "texto": "Copa Energia abre vaga para Assistente de Controladoria; oportunidade oferece benefícios e aceita PcD - Empregos na Bahia",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeUh4MHJkUHFpWG45NWFlRkZpbk1NRm5XMFlvVi1yLWdiNEY1V2FjMk5kMlN0a2R5VDhRSU41cHZkMmh2SmhiSG13OW5SWlducVY2ZlF3R3FGc2VoNURRT1NURWZybDM0X1ZQTnl3YjFoVjZoOUk0ZnN0VWVpbDdaZXZyUk0?oc=5",
-     "data": "2026-12-01",
-     "pontos": 3
+     "texto": "EMS recebe aval da Anvisa para Ozivy 1,7 e Ozivy 2,4 contra obesidade Por Reuters - Investing.com Brasil - Finanças, Câmbio e Investimentos",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOHphYzd0MXpTbFk3a1JIUWFSbV9jTzZYNUt0VmdxMEt2VUZnZEVJdG9oTDRJZnV4M2g0dEFLYWdhMGRCY3VMSmR3VXhQaXp0ekpPay1GYlM4aFNrN2g3ZkpRNGUxekcwakdKT2xyQ2hJOU1WcVVvWEZtNlp1Z1lmaEVhQnlFZDUxYzc4M0o2bzEyVzdzZVNNQ2VXVVVqa0t0SUZZM0p0dUZGRHZ0RlZuMTlKRFE3MmtPVEE0TUlpbFA?oc=5",
+     "data": "2026-12-07",
+     "pontos": 2
     }
    ]
   },
@@ -1659,16 +1750,6 @@
    "estado": "MG",
    "funcionarios": "8781",
    "busca": "Stellantis South America",
-   "score": 0,
-   "sinais": []
-  },
-  {
-   "empresa": "EMS",
-   "segmento": "Farmacêutico",
-   "cidade": "Hortolândia",
-   "estado": "SP",
-   "funcionarios": "14386",
-   "busca": "EMS",
    "score": 0,
    "sinais": []
   },
@@ -1779,6 +1860,16 @@
    "estado": "SP",
    "funcionarios": "6279",
    "busca": "Hypera",
+   "score": 0,
+   "sinais": []
+  },
+  {
+   "empresa": "Copa Energia",
+   "segmento": "Gás (GLP)",
+   "cidade": "São Paulo",
+   "estado": "SP",
+   "funcionarios": "3549",
+   "busca": "Copa Energia",
    "score": 0,
    "sinais": []
   }
